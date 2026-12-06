@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PodcastShowcase } from "@/components/PodcastShowcase";
 import { INTEGRANTES } from "@/data/integrantes";
 
 const PREVIEW_MEMBERS = INTEGRANTES.slice(0, 6);
@@ -175,6 +176,8 @@ export default function Home() {
         </div>
       </section>
 
+      <PodcastShowcase />
+
       <section className="observatory section-pad" id="observatorio">
         <div className="container obs-grid">
           <div className="obs-copy" id="paises">
@@ -301,31 +304,6 @@ export default function Home() {
               </span>
             </Link>
           </div>
-        </div>
-      </section>
-
-      <section className="feature-strip" id="podcast">
-        <div className="container feature-grid">
-          <div className="feature-icon">♫</div>
-          <div>
-            <p className="eyebrow">
-              <span className="eyebrow-dot"></span> FORPINCLUSAO em áudio
-            </p>
-            <h2>
-              Pesquisa também se faz em <em>conversa.</em>
-            </h2>
-          </div>
-          <p>
-            Em breve: episódios do nosso podcast com quem pesquisa e vive a
-            educação inclusiva.
-          </p>
-          <Link
-            className="round-arrow"
-            href="#contato"
-            aria-label="Entre em contato sobre o podcast"
-          >
-            ↗
-          </Link>
         </div>
       </section>
 

@@ -4,6 +4,7 @@ import Link from "next/link";
 const FOOTER_LINKS = [
   { href: "/#grupo", label: "O grupo" },
   { href: "/integrantes", label: "Integrantes" },
+  { href: "/podcast", label: "Podcast" },
   { href: "/#pesquisa", label: "Pesquisa" },
   { href: "/#acervo", label: "Acervo" },
 ];
