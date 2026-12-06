@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -34,12 +35,13 @@ export function Header() {
           aria-label="FORPINCLUSAO, página inicial"
           onClick={closeMenu}
         >
-          <span className="brand-wordmark">
-            FORP<span>Inclusão</span>
-          </span>
-          <span className="brand-tagline">
-            Psicologia Histórico-Cultural
-          </span>
+          <Image
+            src="/images/logo-forpinclusao.png"
+            alt="FORPINCLUSAO — Formação de Professores e Inclusão na perspectiva da Psicologia Histórico-Cultural"
+            width={946}
+            height={341}
+            priority
+          />
         </Link>
 
         <button

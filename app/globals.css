@@ -100,7 +100,7 @@ a {
 }
 
 .header-main {
-  height: 76px;
+  height: 88px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -108,37 +108,13 @@ a {
 
 .brand {
   display: flex;
-  flex-direction: column;
-  line-height: 1.1;
+  align-items: center;
 }
 
-.brand-wordmark {
-  font-family: var(--display);
-  font-weight: 800;
-  font-size: 22px;
-  letter-spacing: -.04em;
-  color: var(--green);
-}
-
-.brand-wordmark span {
-  color: var(--leaf);
-}
-
-.brand-wordmark-light {
-  color: #FFF9F0;
-}
-
-.brand-wordmark-light span {
-  color: #F0C4A5;
-}
-
-.brand-tagline {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-top: 2px;
+.brand img {
+  display: block;
+  width: 240px;
+  height: auto;
 }
 
 .main-nav {
@@ -1095,6 +1071,14 @@ h2 {
   gap: 24px;
 }
 
+.footer-brand img {
+  display: block;
+  width: 205px;
+  height: auto;
+  filter: brightness(0) invert(1);
+  opacity: .9;
+}
+
 .footer-main > p {
   font-size: 11px;
   color: #b3c4b5;
@@ -1299,6 +1283,7 @@ h2 {
 /* Responsive */
 @media (max-width: 900px) {
   .container { width: min(100% - 42px, 720px); }
+  .brand img { width: 210px; }
   .main-nav { gap: 14px; font-size: 12px; }
   .nav-cta { padding: 8px 12px; }
   .hero-grid { grid-template-columns: 1fr .8fr; padding: 34px 0; }
@@ -1316,9 +1301,8 @@ h2 {
 @media (max-width: 680px) {
   .container { width: calc(100% - 40px); }
   .utility { font-size: 9px; }
-  .header-main { height: 68px; }
-  .brand-wordmark { font-size: 19px; }
-  .brand-tagline { font-size: 9px; }
+  .header-main { height: 74px; }
+  .brand img { width: 185px; }
   .menu-toggle {
     width: 40px;
     height: 40px;
@@ -1335,7 +1319,7 @@ h2 {
   .main-nav {
     display: none;
     position: absolute;
-    top: 100px;
+    top: 106px;
     left: 0;
     right: 0;
     background: var(--paper);
@@ -1372,6 +1356,7 @@ h2 {
   .contact-inner { display: block; }
   .contact-inner .button { margin-top: 18px; }
   .footer-main { grid-template-columns: 1fr; gap: 16px; padding: 30px 0 22px; }
+  .footer-brand img { width: 180px; }
   .footer-links { grid-column: auto; flex-wrap: wrap; gap: 16px; }
   .footer-bottom { flex-wrap: wrap; gap: 10px; }
   .footer-bottom span:nth-child(2) { display: none; }
