@@ -54,8 +54,8 @@ export default function PodcastPage() {
                   <Image
                     src={ep.image}
                     alt={ep.descricaoImagem}
-                    width={900}
-                    height={900}
+                    width={ep.imageWidth ?? 819}
+                    height={ep.imageHeight ?? 1024}
                     className="podcast-cover-img"
                   />
                 ) : (

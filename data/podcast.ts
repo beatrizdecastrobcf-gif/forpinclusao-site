@@ -11,6 +11,8 @@ export interface PodcastEpisode {
   recursosAcessibilidade: string[];
   descricaoImagem: string;
   image?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   youtubeUrl?: string;
 }
 
@@ -46,6 +48,10 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
     ],
     descricaoImagem:
       "Gravação em estúdio com iluminação em tons de azul, estante com livros e plantas decorativas. Participam a Profa. Dra. Giovana, a Profa. Dra. Geandra e o apresentador Prof. Dr. Diego, com janela de intérprete de Libras no canto inferior direito.",
+    image: "/images/podcast-ep01.jpg",
+    imageWidth: 819,
+    imageHeight: 1024,
+    youtubeUrl: "https://www.youtube.com/watch?v=7OL9dB06fr4",
   },
   {
     id: "episodio-02",
@@ -64,5 +70,9 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
     recursosAcessibilidade: ["Legendas disponibilizadas pela plataforma YouTube"],
     descricaoImagem:
       "Arte de divulgação do segundo episódio do POD-DI – Diálogos Inclusivos com o tema “Políticas, Currículos e Desafios da Formação Inicial para a Educação Inclusiva”, fotografias do apresentador Prof. Dr. Diego Rodrigues e dos convidados Profa. Dra. Tânia França e Prof. Me. Thiago Solon, além das logomarcas institucionais apoiadoras.",
+    image: "/images/podcast-ep02.jpg",
+    imageWidth: 819,
+    imageHeight: 1024,
+    youtubeUrl: "https://www.youtube.com/watch?v=2clEtzSrOBI",
   },
 ];

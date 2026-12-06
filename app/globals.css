@@ -1315,7 +1315,9 @@ h2 {
 .podcast-cover-img {
   display: block;
   width: 100%;
+  max-width: 330px;
   height: auto;
+  margin: 0 auto;
   border-radius: 4px;
   border: 1px solid var(--line);
 }

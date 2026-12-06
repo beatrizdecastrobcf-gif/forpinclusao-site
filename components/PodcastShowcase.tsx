@@ -49,8 +49,8 @@ export function PodcastShowcase() {
               <Image
                 src={current.image}
                 alt={current.descricaoImagem}
-                width={900}
-                height={900}
+                width={current.imageWidth ?? 819}
+                height={current.imageHeight ?? 1024}
                 className="podcast-cover-img"
               />
             ) : (
