@@ -1,9 +1,16 @@
 import Link from "next/link";
 import { PodcastShowcase } from "@/components/PodcastShowcase";
+import { ACERVO_PUBLICACOES } from "@/data/acervo";
 import { INTEGRANTES } from "@/data/integrantes";
 
 const PREVIEW_MEMBERS = INTEGRANTES.slice(0, 6);
 const REMAINING_COUNT = Math.max(0, INTEGRANTES.length - PREVIEW_MEMBERS.length);
+const ARTIGOS_COUNT = ACERVO_PUBLICACOES.filter(
+  (p) => p.categoria === "artigos"
+).length;
+const LIVROS_COUNT = ACERVO_PUBLICACOES.filter(
+  (p) => p.categoria === "livros"
+).length;
 
 export default function Home() {
   return (
@@ -169,7 +176,7 @@ export default function Home() {
             <Link href="#podcast">
               <span>03</span> Podcast <b>↗</b>
             </Link>
-            <Link href="#acervo">
+            <Link href="/acervo">
               <span>04</span> Textos produzidos <b>↗</b>
             </Link>
           </div>
@@ -255,14 +262,13 @@ export default function Home() {
                 Conhecimento <em>compartilhado.</em>
               </h2>
             </div>
-            <p className="archive-intro">
-              Pesquisas, artigos, livros e materiais produzidos por integrantes
-              do FORPINCLUSAO.
-            </p>
+            <Link className="arrow-link" href="/acervo">
+              Explorar todo o acervo ({ACERVO_PUBLICACOES.length}) <span>↗</span>
+            </Link>
           </div>
 
           <div className="archive-grid">
-            <Link className="archive-card" href="#contato">
+            <Link className="archive-card" href="/acervo">
               <span className="archive-index">01 / PESQUISA</span>
               <span className="archive-emoji">↗</span>
               <h3>
@@ -276,21 +282,24 @@ export default function Home() {
               </span>
             </Link>
 
-            <Link className="archive-card" href="#contato">
+            <Link className="archive-card" href="/acervo">
               <span className="archive-index">02 / PUBLICAÇÕES</span>
               <span className="archive-emoji">✳</span>
               <h3>
-                Artigos,
+                Artigos &amp;
                 <br />
-                livros &amp; capítulos
+                livros publicados
               </h3>
-              <p>Produção acadêmica do grupo</p>
+              <p>
+                {ARTIGOS_COUNT} artigos em periódicos e {LIVROS_COUNT} livros
+                publicados
+              </p>
               <span className="card-link">
-                Em organização <b>↗</b>
+                Ver publicações <b>↗</b>
               </span>
             </Link>
 
-            <Link className="archive-card" href="#contato">
+            <Link className="archive-card" href="/acervo">
               <span className="archive-index">03 / MATERIAIS</span>
               <span className="archive-emoji">↗</span>
               <h3>

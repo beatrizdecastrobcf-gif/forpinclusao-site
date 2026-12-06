@@ -6,7 +6,7 @@ const FOOTER_LINKS = [
   { href: "/integrantes", label: "Integrantes" },
   { href: "/podcast", label: "Podcast" },
   { href: "/#pesquisa", label: "Pesquisa" },
-  { href: "/#acervo", label: "Acervo" },
+  { href: "/acervo", label: "Acervo" },
 ];
 
 export function Footer() {

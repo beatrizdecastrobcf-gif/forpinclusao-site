@@ -1,0 +1,45 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { AcervoTabs } from "@/components/AcervoTabs";
+import { ACERVO_PUBLICACOES } from "@/data/acervo";
+
+export const metadata: Metadata = {
+  title: "Acervo e Publicações | FORPINCLUSAO",
+  description:
+    "Produções acadêmicas do grupo FORPINCLUSAO: artigos completos publicados em periódicos, livros organizados, teses, dissertações e textos da pesquisa.",
+};
+
+export default function AcervoPage() {
+  const artigosCount = ACERVO_PUBLICACOES.filter(
+    (p) => p.categoria === "artigos"
+  ).length;
+  const livrosCount = ACERVO_PUBLICACOES.filter(
+    (p) => p.categoria === "livros"
+  ).length;
+
+  return (
+    <section className="members-page section-pad">
+      <div className="container">
+        <div className="members-page-header">
+          <div>
+            <Link className="back-link" href="/#acervo">
+              ← Voltar para a página inicial
+            </Link>
+            <p className="eyebrow eyebrow-green">
+              <span className="eyebrow-dot"></span> Produção do grupo
+            </p>
+            <h1>
+              Acervo e <em>publicações.</em>
+            </h1>
+          </div>
+          <p className="members-page-lede">
+            {artigosCount} artigos completos em periódicos e {livrosCount}{" "}
+            livros publicados, organizados por tipo de produção acadêmica.
+          </p>
+        </div>
+
+        <AcervoTabs />
+      </div>
+    </section>
+  );
+}
