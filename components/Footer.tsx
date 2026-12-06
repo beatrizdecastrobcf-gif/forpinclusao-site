@@ -2,11 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 const FOOTER_LINKS = [
-  { href: "/#grupo", label: "O grupo" },
-  { href: "/integrantes", label: "Integrantes" },
-  { href: "/podcast", label: "Podcast" },
   { href: "/#pesquisa", label: "Pesquisa" },
+  { href: "/podcast", label: "Podcast" },
   { href: "/acervo", label: "Acervo" },
+  { href: "/integrantes", label: "Integrantes" },
+  { href: "/#contato", label: "Contato" },
 ];
 
 export function Footer() {

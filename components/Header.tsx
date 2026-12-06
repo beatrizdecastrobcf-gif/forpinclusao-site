@@ -5,12 +5,11 @@ import Link from "next/link";
 import { useState } from "react";
 
 const NAV_ITEMS = [
-  { href: "/#grupo", label: "O grupo" },
   { href: "/#pesquisa", label: "Pesquisa" },
   { href: "/#podcast", label: "Podcast" },
-  { href: "/#acervo", label: "Acervo" },
-  { href: "/#observatorio", label: "Observatório" },
-  { href: "/#noticias", label: "Notícias" },
+  { href: "/acervo", label: "Acervo" },
+  { href: "/integrantes", label: "Integrantes" },
+  { href: "/#observatorio", label: "Rede" },
 ];
 
 export function Header() {

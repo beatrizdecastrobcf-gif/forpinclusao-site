@@ -2,264 +2,159 @@ import Link from "next/link";
 import { PodcastShowcase } from "@/components/PodcastShowcase";
 import { ACERVO_PUBLICACOES } from "@/data/acervo";
 import { INTEGRANTES } from "@/data/integrantes";
+import { PODCAST_EPISODES, PODCAST_INFO } from "@/data/podcast";
 
+const ARTIGOS = ACERVO_PUBLICACOES.filter((p) => p.categoria === "artigos");
+const LIVROS = ACERVO_PUBLICACOES.filter((p) => p.categoria === "livros");
+const PREVIEW_ARTIGOS = ARTIGOS.slice(0, 3);
 const PREVIEW_MEMBERS = INTEGRANTES.slice(0, 6);
-const REMAINING_COUNT = Math.max(0, INTEGRANTES.length - PREVIEW_MEMBERS.length);
-const ARTIGOS_COUNT = ACERVO_PUBLICACOES.filter(
-  (p) => p.categoria === "artigos"
-).length;
-const LIVROS_COUNT = ACERVO_PUBLICACOES.filter(
-  (p) => p.categoria === "livros"
-).length;
 
 export default function Home() {
   return (
     <>
       <section className="hero" id="inicio">
-        <div className="hero-orbit orbit-one"></div>
-        <div className="hero-orbit orbit-two"></div>
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">
-              <span className="eyebrow-dot"></span> Conhecimento que cria raízes
+              <span className="eyebrow-dot"></span> PPGE / UECE · Psicologia
+              Histórico-Cultural
             </p>
             <h1>
-              Formação docente
-              <br />
-              para <em>incluir</em> e transformar.
+              Formação de professores e <em>inclusão</em> escolar.
             </h1>
             <p className="hero-text">
-              Um espaço de pesquisa, diálogo e partilha sobre a formação de
-              professores e a inclusão, com base na Psicologia Histórico-Cultural.
+              Grupo de pesquisa dedicado à formação docente e à educação
+              inclusiva, articulando pesquisadoras, pesquisadores e produções
+              científicas entre Brasil, Cabo Verde, Cuba e Argentina.
             </p>
             <div className="hero-actions">
-              <Link className="button button-light" href="#pesquisa">
-                Conheça a pesquisa <span>↗</span>
+              <Link className="button button-light" href="/acervo">
+                Explorar acervo <span>↗</span>
               </Link>
-              <Link className="text-link" href="/integrantes">
-                Ver integrantes <span>↗</span>
+              <Link className="button button-outline" href="/integrantes">
+                Conhecer {INTEGRANTES.length} integrantes <span>↗</span>
               </Link>
             </div>
           </div>
 
-          <div className="hero-art" aria-hidden="true">
-            <div className="art-ring"></div>
-            <div className="art-card">
-              <div className="art-topline">
-                <span>FORPINCLUSAO</span>
-                <span>01 / pesquisa</span>
-              </div>
-              <div className="tree-mark">
-                <span className="leaf leaf-a"></span>
-                <span className="leaf leaf-b"></span>
-                <span className="leaf leaf-c"></span>
-                <span className="leaf leaf-d"></span>
-                <span className="leaf leaf-e"></span>
-                <span className="leaf leaf-f"></span>
-                <span className="leaf leaf-g"></span>
-                <span className="leaf leaf-h"></span>
-                <span className="leaf leaf-i"></span>
-                <span className="trunk"></span>
-              </div>
-              <p>
-                Aprender
-                <br />
-                em comunidade.
-              </p>
-              <div className="art-bottom">
-                <span>BRASIL</span>
-                <span>·</span>
-                <span>CABO VERDE</span>
-                <span>·</span>
-                <span>CUBA</span>
-              </div>
+          <aside className="hero-showcase" aria-label="Resumo do repositório">
+            <div className="showcase-header">
+              <span>VITRINE DO REPOSITÓRIO</span>
+              <span>FORPINCLUSÃO</span>
             </div>
-            <span className="art-spark spark-one">✳</span>
-            <span className="art-spark spark-two">✳</span>
-          </div>
-        </div>
 
-        <div className="hero-footer">
-          <div className="container hero-footer-inner">
-            <span>Pesquisa com compromisso público</span>
-            <span className="scroll-hint">
-              DESLIZE PARA DESCOBRIR <i>↓</i>
-            </span>
-            <span>Educação · Diversidade · Direitos</span>
-          </div>
-        </div>
-      </section>
+            <div className="showcase-stats">
+              <Link href="/integrantes" className="showcase-stat-item">
+                <strong>{INTEGRANTES.length}</strong>
+                <div>
+                  <h3>Integrantes</h3>
+                  <p>Doutores, doutorandos e mestrandos em rede</p>
+                </div>
+                <span aria-hidden="true">↗</span>
+              </Link>
 
-      <section className="intro-section section-pad" id="grupo">
-        <div className="container intro-grid">
-          <div>
-            <p className="eyebrow eyebrow-green">
-              <span className="eyebrow-dot"></span> Quem somos
-            </p>
-            <h2>
-              Pesquisa que cresce
-              <br />
-              no encontro de <em>muitas vozes.</em>
-            </h2>
-          </div>
-          <div className="intro-copy">
-            <p>
-              O FORPINCLUSAO investiga a formação de professores e a inclusão na
-              perspectiva da Psicologia Histórico-Cultural, reunindo
-              pesquisadoras, pesquisadores e estudantes em rede internacional.
-            </p>
-            <Link className="arrow-link" href="/integrantes">
-              Conheça os integrantes <span>↗</span>
-            </Link>
-          </div>
+              <Link href="/acervo" className="showcase-stat-item">
+                <strong>
+                  {ARTIGOS.length}+{LIVROS.length}
+                </strong>
+                <div>
+                  <h3>Publicações no acervo</h3>
+                  <p>
+                    {ARTIGOS.length} artigos em periódicos e {LIVROS.length}{" "}
+                    livros publicados
+                  </p>
+                </div>
+                <span aria-hidden="true">↗</span>
+              </Link>
+
+              <Link href="#podcast" className="showcase-stat-item">
+                <strong>{PODCAST_EPISODES.length}</strong>
+                <div>
+                  <h3>Episódios do {PODCAST_INFO.sigla}</h3>
+                  <p>Podcast Diálogos Inclusivos com Libras e legendas</p>
+                </div>
+                <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+
+            <div className="showcase-footer">
+              <span>Brasil · Cabo Verde · Cuba · Argentina</span>
+              <a
+                href={PODCAST_INFO.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {PODCAST_INFO.instagramHandle} ↗
+              </a>
+            </div>
+          </aside>
         </div>
       </section>
 
       <section className="research-section section-pad" id="pesquisa">
-        <div className="container">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">
-                <span className="eyebrow-dot"></span> Pesquisa em destaque
-              </p>
-              <h2>
-                “A formação de professores
-                <br />é inclusiva”?
-              </h2>
-            </div>
-            <p className="section-lede">
-              Investigação coletiva sobre formação docente, inclusão e as
-              condições concretas que fazem a diferença nas escolas.
+        <div className="container research-layout" id="grupo">
+          <div className="research-intro-col">
+            <p className="eyebrow eyebrow-green">
+              <span className="eyebrow-dot"></span> Pesquisa em destaque
             </p>
-          </div>
-
-          <div className="research-card">
-            <div className="research-card-main">
-              <span className="pill">Pesquisa internacional</span>
-              <h3>
-                Olhar para a formação.
-                <br />
-                Escutar os contextos.
-              </h3>
-              <p>
-                Conheça participantes, países, universidades e materiais
-                produzidos no percurso desta pesquisa.
-              </p>
+            <h2>
+              “A formação inicial dos professores é <em>inclusiva?”</em>
+            </h2>
+            <p className="research-desc">
+              Estudo coletivo entre Brasil, Argentina, Cuba e Cabo Verde sobre
+              políticas, currículos e condições concretas que fortalecem a
+              educação inclusiva nas escolas e universidades.
+            </p>
+            <div className="research-actions">
               <Link className="button button-green" href="/integrantes">
-                Conhecer participantes <span>↗</span>
+                Ver equipe da pesquisa <span>↗</span>
               </Link>
-            </div>
-            <div className="research-stat">
-              <span className="stat-symbol">✳</span>
-              <span className="stat-label">Rede ativa</span>
-              <div className="stat-line"></div>
-              <p>
-                {INTEGRANTES.length} integrantes entre Brasil, Cabo Verde e Cuba.
-              </p>
-              <Link
-                href="/integrantes"
-                className="round-arrow"
-                aria-label="Ver participantes"
-              >
-                ↗
+              <Link className="arrow-link" href="/podcast">
+                Ouvir episódios relacionados <span>↗</span>
               </Link>
             </div>
           </div>
 
-          <div className="research-links">
-            <Link href="/integrantes">
-              <span>01</span> Participantes <b>↗</b>
-            </Link>
-            <Link href="#observatorio">
-              <span>02</span> Países e universidades <b>↗</b>
-            </Link>
-            <Link href="#podcast">
-              <span>03</span> Podcast <b>↗</b>
-            </Link>
-            <Link href="/acervo">
-              <span>04</span> Textos produzidos <b>↗</b>
-            </Link>
+          <div className="research-network-box" id="observatorio">
+            <span className="pill">Observatório e rede</span>
+            <h3>Países e instituições participantes</h3>
+            <ul className="network-list">
+              <li>
+                <strong>Brasil</strong>
+                <span>
+                  UECE, UFC, UVA, CREACE, GEPENCI, EDUCAS e redes municipais
+                </span>
+              </li>
+              <li>
+                <strong>Cabo Verde</strong>
+                <span>
+                  Universidade de Cabo Verde e Escola Universitária Católica
+                </span>
+              </li>
+              <li>
+                <strong>Cuba</strong>
+                <span>Universidade de Ciego de Ávila (UNICA)</span>
+              </li>
+              <li>
+                <strong>Argentina</strong>
+                <span>Estudo e diálogo comparado na pesquisa em rede</span>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
 
       <PodcastShowcase />
 
-      <section className="observatory section-pad" id="observatorio">
-        <div className="container obs-grid">
-          <div className="obs-copy" id="paises">
-            <p className="eyebrow eyebrow-green">
-              <span className="eyebrow-dot"></span> Observatório e rede
-            </p>
-            <h2>
-              Formação docente
-              <br />
-              em <em>perspectiva.</em>
-            </h2>
-            <p>
-              Documentos, contextos educacionais e diálogos entre instituições
-              parceiras da pesquisa — com presença no Brasil, Cabo Verde e Cuba.
-            </p>
-            <div className="obs-pills">
-              <span>Brasil · UECE, UFC, UVA</span>
-              <span>Cabo Verde</span>
-              <span>Cuba · Ciego de Ávila</span>
-            </div>
-            <Link className="button button-outline" href="/integrantes">
-              Ver rede de pesquisadores <span>↗</span>
-            </Link>
-          </div>
-
-          <div className="obs-map">
-            <div className="map-caption">
-              <span>01 — DOCUMENTOS</span>
-              <span>02 — CONTEXTOS</span>
-              <span>03 — DIÁLOGOS</span>
-            </div>
-            <div className="map-lines">
-              <svg
-                viewBox="0 0 580 280"
-                role="img"
-                aria-label="Ilustração abstrata conectando países"
-              >
-                <path d="M39 187 C101 58 192 232 265 127 S404 45 541 107" />
-                <path d="M27 94 C145 224 212 43 331 168 S466 254 550 193" />
-                <path d="M118 257 C180 156 183 94 307 45 S430 158 487 46" />
-              </svg>
-              <i className="map-node node-a"></i>
-              <i className="map-node node-b"></i>
-              <i className="map-node node-c"></i>
-              <i className="map-node node-d"></i>
-              <span className="map-word word-a">FORMAÇÃO</span>
-              <span className="map-word word-b">DIÁLOGO</span>
-              <span className="map-word word-c">INCLUSÃO</span>
-              <div className="map-center">
-                Conhecer
-                <br />
-                para transformar<span>✳</span>
-              </div>
-            </div>
-            <div className="map-legend">
-              <span>
-                <i></i> Brasil · Cabo Verde · Cuba
-              </span>
-              <Link href="/integrantes">
-                Explorar rede <b>↗</b>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="archive-section section-pad" id="acervo">
         <div className="container">
           <div className="archive-heading">
             <div>
               <p className="eyebrow eyebrow-green">
-                <span className="eyebrow-dot"></span> Produção do grupo
+                <span className="eyebrow-dot"></span> Acervo acadêmico
               </p>
               <h2>
-                Conhecimento <em>compartilhado.</em>
+                Artigos e livros <em>publicados.</em>
               </h2>
             </div>
             <Link className="arrow-link" href="/acervo">
@@ -267,51 +162,56 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="archive-grid">
-            <Link className="archive-card" href="/acervo">
-              <span className="archive-index">01 / PESQUISA</span>
-              <span className="archive-emoji">↗</span>
-              <h3>
-                Teses &amp;
-                <br />
-                dissertações
-              </h3>
-              <p>Trabalhos defendidos e em andamento</p>
-              <span className="card-link">
-                Em organização <b>↗</b>
-              </span>
-            </Link>
+          <div className="acervo-showcase-grid">
+            <div className="acervo-showcase-col">
+              <div className="acervo-col-head">
+                <span className="pill">Artigos em periódicos</span>
+                <span>{ARTIGOS.length} disponíveis</span>
+              </div>
+              <div className="acervo-mini-list">
+                {PREVIEW_ARTIGOS.map((item) => (
+                  <a
+                    key={item.id}
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="acervo-mini-item"
+                  >
+                    <span className="acervo-mini-venue">{item.referencia}</span>
+                    <h3>{item.titulo}</h3>
+                    <p>{item.autores}</p>
+                  </a>
+                ))}
+              </div>
+              <Link className="arrow-link" href="/acervo">
+                Ver todos os {ARTIGOS.length} artigos <span>↗</span>
+              </Link>
+            </div>
 
-            <Link className="archive-card" href="/acervo">
-              <span className="archive-index">02 / PUBLICAÇÕES</span>
-              <span className="archive-emoji">✳</span>
-              <h3>
-                Artigos &amp;
-                <br />
-                livros publicados
-              </h3>
-              <p>
-                {ARTIGOS_COUNT} artigos em periódicos e {LIVROS_COUNT} livros
-                publicados
-              </p>
-              <span className="card-link">
-                Ver publicações <b>↗</b>
-              </span>
-            </Link>
-
-            <Link className="archive-card" href="/acervo">
-              <span className="archive-index">03 / MATERIAIS</span>
-              <span className="archive-emoji">↗</span>
-              <h3>
-                Textos
-                <br />
-                da pesquisa
-              </h3>
-              <p>Leituras e materiais produzidos</p>
-              <span className="card-link">
-                Em organização <b>↗</b>
-              </span>
-            </Link>
+            <div className="acervo-showcase-col">
+              <div className="acervo-col-head">
+                <span className="pill">Livros publicados</span>
+                <span>{LIVROS.length} disponíveis</span>
+              </div>
+              <div className="acervo-mini-list">
+                {LIVROS.map((item) => (
+                  <a
+                    key={item.id}
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="acervo-mini-item"
+                  >
+                    <span className="acervo-mini-venue">{item.referencia}</span>
+                    <h3>{item.titulo}</h3>
+                    <p>{item.autores}</p>
+                  </a>
+                ))}
+              </div>
+              <Link className="arrow-link" href="/acervo">
+                Abrir livros e categorias no acervo <span>↗</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -324,7 +224,7 @@ export default function Home() {
                 <span className="eyebrow-dot"></span> Pessoas do FORPINCLUSAO
               </p>
               <h2>
-                Conhecimento se faz <em>em coletivo.</em>
+                Quem constrói o <em>grupo.</em>
               </h2>
             </div>
             <Link className="arrow-link" href="/integrantes">
@@ -354,38 +254,12 @@ export default function Home() {
 
           <div className="people-summary-bar">
             <span>
-              + {REMAINING_COUNT} integrantes com biografia, e-mail e Currículo
-              Lattes
+              Doutores, pós-doutorandos, doutorandos e mestrandos com biografia,
+              e-mail e Currículo Lattes.
             </span>
             <Link className="button button-green" href="/integrantes">
-              Explorar por abas (Doutores, Pós-graduação e Rede) <span>↗</span>
+              Filtrar os {INTEGRANTES.length} integrantes por abas <span>↗</span>
             </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="updates-section section-pad" id="noticias">
-        <div className="container updates-grid">
-          <div className="news-empty">
-            <span className="news-date">NOTÍCIAS E ENCONTROS</span>
-            <h3>Novidades do grupo</h3>
-            <p>
-              Espaço reservado para divulgação de eventos, seminários e
-              atividades do FORPINCLUSAO.
-            </p>
-            <Link className="arrow-link" href="#contato">
-              Enviar informação <span>↗</span>
-            </Link>
-          </div>
-
-          <div className="gallery-visual" id="painel">
-            <span className="gallery-sun">✳</span>
-            <div className="gallery-shape shape-one"></div>
-            <div className="gallery-shape shape-two"></div>
-            <span className="gallery-label">PAINEL · MEMÓRIAS EM CONSTRUÇÃO</span>
-            <p className="gallery-caption">
-              Encontros, fotos e registros do grupo serão reunidos aqui.
-            </p>
           </div>
         </div>
       </section>
@@ -394,18 +268,28 @@ export default function Home() {
         <div className="container contact-inner">
           <div>
             <p className="eyebrow">
-              <span className="eyebrow-dot"></span> Vamos conversar?
+              <span className="eyebrow-dot"></span> Contato e redes
             </p>
             <h2>
-              Ideias crescem quando são <em>partilhadas.</em>
+              Fale com o grupo <em>FORPInclusão.</em>
             </h2>
           </div>
-          <a
-            className="button button-light"
-            href="mailto:contato@forpinclusao.org.br"
-          >
-            Entre em contato <span>↗</span>
-          </a>
+          <div className="contact-actions">
+            <a
+              className="button button-light"
+              href={PODCAST_INFO.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram {PODCAST_INFO.instagramHandle} <span>↗</span>
+            </a>
+            <a
+              className="button button-dark-outline"
+              href="mailto:contato@forpinclusao.org.br"
+            >
+              contato@forpinclusao.org.br <span>↗</span>
+            </a>
+          </div>
         </div>
       </section>
     </>
