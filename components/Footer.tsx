@@ -1,11 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
 
 const FOOTER_LINKS = [
   { href: "/#grupo", label: "O grupo" },
+  { href: "/integrantes", label: "Integrantes" },
   { href: "/#pesquisa", label: "Pesquisa" },
   { href: "/#acervo", label: "Acervo" },
-  { href: "/#painel", label: "Painel" },
 ];
 
 export function Footer() {
@@ -15,12 +14,9 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container footer-main">
         <Link href="/#inicio" className="footer-brand">
-          <Image
-            src="/images/logo-forpinclusao.png"
-            alt="FORPINCLUSAO"
-            width={946}
-            height={341}
-          />
+          <span className="brand-wordmark brand-wordmark-light">
+            FORP<span>Inclusão</span>
+          </span>
         </Link>
         <p>
           Formação de professores e inclusão

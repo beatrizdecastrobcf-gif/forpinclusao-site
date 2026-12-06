@@ -1,4 +1,8 @@
 import Link from "next/link";
+import { INTEGRANTES } from "@/data/integrantes";
+
+const PREVIEW_MEMBERS = INTEGRANTES.slice(0, 6);
+const REMAINING_COUNT = Math.max(0, INTEGRANTES.length - PREVIEW_MEMBERS.length);
 
 export default function Home() {
   return (
@@ -24,8 +28,8 @@ export default function Home() {
               <Link className="button button-light" href="#pesquisa">
                 Conheça a pesquisa <span>↗</span>
               </Link>
-              <Link className="text-link" href="#acervo">
-                Explore o repositório <span>↓</span>
+              <Link className="text-link" href="/integrantes">
+                Ver integrantes <span>↗</span>
               </Link>
             </div>
           </div>
@@ -57,9 +61,9 @@ export default function Home() {
               <div className="art-bottom">
                 <span>BRASIL</span>
                 <span>·</span>
-                <span>AMÉRICA LATINA</span>
+                <span>CABO VERDE</span>
                 <span>·</span>
-                <span>MUNDO</span>
+                <span>CUBA</span>
               </div>
             </div>
             <span className="art-spark spark-one">✳</span>
@@ -92,14 +96,12 @@ export default function Home() {
           </div>
           <div className="intro-copy">
             <p>
-              O FORPINCLUSAO é um grupo de pesquisa dedicado a investigar a
-              formação de professores e a inclusão na perspectiva da Psicologia
-              Histórico-Cultural. Reunimos pesquisadoras, pesquisadores e
-              estudantes em torno de perguntas que ajudam a construir uma
-              educação mais acolhedora e acessível.
+              O FORPINCLUSAO investiga a formação de professores e a inclusão na
+              perspectiva da Psicologia Histórico-Cultural, reunindo
+              pesquisadoras, pesquisadores e estudantes em rede internacional.
             </p>
-            <Link className="arrow-link" href="#integrantes">
-              Conheça o grupo <span>↗</span>
+            <Link className="arrow-link" href="/integrantes">
+              Conheça os integrantes <span>↗</span>
             </Link>
           </div>
         </div>
@@ -118,7 +120,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="section-lede">
-              Uma investigação coletiva sobre formação docente, inclusão e as
+              Investigação coletiva sobre formação docente, inclusão e as
               condições concretas que fazem a diferença nas escolas.
             </p>
           </div>
@@ -135,17 +137,19 @@ export default function Home() {
                 Conheça participantes, países, universidades e materiais
                 produzidos no percurso desta pesquisa.
               </p>
-              <Link className="button button-green" href="#paises">
-                Acompanhe a pesquisa <span>↗</span>
+              <Link className="button button-green" href="/integrantes">
+                Conhecer participantes <span>↗</span>
               </Link>
             </div>
             <div className="research-stat">
               <span className="stat-symbol">✳</span>
-              <span className="stat-label">Uma rede em construção</span>
+              <span className="stat-label">Rede ativa</span>
               <div className="stat-line"></div>
-              <p>Diálogo entre diferentes realidades educacionais.</p>
+              <p>
+                {INTEGRANTES.length} integrantes entre Brasil, Cabo Verde e Cuba.
+              </p>
               <Link
-                href="#participantes"
+                href="/integrantes"
                 className="round-arrow"
                 aria-label="Ver participantes"
               >
@@ -155,16 +159,16 @@ export default function Home() {
           </div>
 
           <div className="research-links">
-            <Link href="#participantes">
+            <Link href="/integrantes">
               <span>01</span> Participantes <b>↗</b>
             </Link>
-            <Link href="#paises">
+            <Link href="#observatorio">
               <span>02</span> Países e universidades <b>↗</b>
             </Link>
             <Link href="#podcast">
               <span>03</span> Podcast <b>↗</b>
             </Link>
-            <Link href="#textos">
+            <Link href="#acervo">
               <span>04</span> Textos produzidos <b>↗</b>
             </Link>
           </div>
@@ -173,9 +177,9 @@ export default function Home() {
 
       <section className="observatory section-pad" id="observatorio">
         <div className="container obs-grid">
-          <div className="obs-copy">
+          <div className="obs-copy" id="paises">
             <p className="eyebrow eyebrow-green">
-              <span className="eyebrow-dot"></span> Observatório
+              <span className="eyebrow-dot"></span> Observatório e rede
             </p>
             <h2>
               Formação docente
@@ -183,11 +187,16 @@ export default function Home() {
               em <em>perspectiva.</em>
             </h2>
             <p>
-              Um ponto de encontro para consultar documentos e informações sobre
-              a formação de professores nos países participantes da pesquisa.
+              Documentos, contextos educacionais e diálogos entre instituições
+              parceiras da pesquisa — com presença no Brasil, Cabo Verde e Cuba.
             </p>
-            <Link className="button button-outline" href="#paises">
-              Acessar o observatório <span>↗</span>
+            <div className="obs-pills">
+              <span>Brasil · UECE, UFC, UVA</span>
+              <span>Cabo Verde</span>
+              <span>Cuba · Ciego de Ávila</span>
+            </div>
+            <Link className="button button-outline" href="/integrantes">
+              Ver rede de pesquisadores <span>↗</span>
             </Link>
           </div>
 
@@ -222,49 +231,12 @@ export default function Home() {
             </div>
             <div className="map-legend">
               <span>
-                <i></i> Países participantes
+                <i></i> Brasil · Cabo Verde · Cuba
               </span>
-              <Link href="#paises">
-                Explorar países <b>↗</b>
+              <Link href="/integrantes">
+                Explorar rede <b>↗</b>
               </Link>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="countries-section section-pad" id="paises">
-        <div className="container">
-          <div className="section-heading dark-heading">
-            <div>
-              <p className="eyebrow">
-                <span className="eyebrow-dot"></span> Pesquisa em rede
-              </p>
-              <h2>
-                Um mapa de saberes
-                <br />e <em>experiências.</em>
-              </h2>
-            </div>
-            <p className="section-lede">
-              Informações gerais, universidades parceiras e documentos de cada
-              país serão reunidos aqui.
-            </p>
-          </div>
-          <div className="country-empty">
-            <span className="country-icon">✳</span>
-            <div>
-              <h3>Países participantes</h3>
-              <p>
-                Esta seção está pronta para receber os países, as instituições
-                envolvidas e os materiais do observatório.
-              </p>
-            </div>
-            <Link
-              className="round-arrow"
-              href="#contato"
-              aria-label="Entre em contato para contribuir"
-            >
-              ↗
-            </Link>
           </div>
         </div>
       </section>
@@ -277,9 +249,7 @@ export default function Home() {
                 <span className="eyebrow-dot"></span> Produção do grupo
               </p>
               <h2>
-                Ideias que viram
-                <br />
-                <em>conhecimento compartilhado.</em>
+                Conhecimento <em>compartilhado.</em>
               </h2>
             </div>
             <p className="archive-intro">
@@ -289,7 +259,7 @@ export default function Home() {
           </div>
 
           <div className="archive-grid">
-            <Link className="archive-card" href="#teses">
+            <Link className="archive-card" href="#contato">
               <span className="archive-index">01 / PESQUISA</span>
               <span className="archive-emoji">↗</span>
               <h3>
@@ -299,11 +269,11 @@ export default function Home() {
               </h3>
               <p>Trabalhos defendidos e em andamento</p>
               <span className="card-link">
-                Ver trabalhos <b>↗</b>
+                Em organização <b>↗</b>
               </span>
             </Link>
 
-            <Link className="archive-card" href="#artigos">
+            <Link className="archive-card" href="#contato">
               <span className="archive-index">02 / PUBLICAÇÕES</span>
               <span className="archive-emoji">✳</span>
               <h3>
@@ -313,11 +283,11 @@ export default function Home() {
               </h3>
               <p>Produção acadêmica do grupo</p>
               <span className="card-link">
-                Ver publicações <b>↗</b>
+                Em organização <b>↗</b>
               </span>
             </Link>
 
-            <Link className="archive-card" href="#textos">
+            <Link className="archive-card" href="#contato">
               <span className="archive-index">03 / MATERIAIS</span>
               <span className="archive-emoji">↗</span>
               <h3>
@@ -327,14 +297,14 @@ export default function Home() {
               </h3>
               <p>Leituras e materiais produzidos</p>
               <span className="card-link">
-                Explorar textos <b>↗</b>
+                Em organização <b>↗</b>
               </span>
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="feature-strip">
+      <section className="feature-strip" id="podcast">
         <div className="container feature-grid">
           <div className="feature-icon">♫</div>
           <div>
@@ -342,20 +312,17 @@ export default function Home() {
               <span className="eyebrow-dot"></span> FORPINCLUSAO em áudio
             </p>
             <h2>
-              Pesquisa também se
-              <br />
-              faz em <em>conversa.</em>
+              Pesquisa também se faz em <em>conversa.</em>
             </h2>
           </div>
           <p>
-            Ouça os episódios do nosso podcast e acompanhe as conversas com quem
-            pesquisa e vive a educação inclusiva.
+            Em breve: episódios do nosso podcast com quem pesquisa e vive a
+            educação inclusiva.
           </p>
           <Link
             className="round-arrow"
-            id="podcast"
             href="#contato"
-            aria-label="Ver episódios do podcast"
+            aria-label="Entre em contato sobre o podcast"
           >
             ↗
           </Link>
@@ -370,90 +337,68 @@ export default function Home() {
                 <span className="eyebrow-dot"></span> Pessoas do FORPINCLUSAO
               </p>
               <h2>
-                Conhecimento se faz
-                <br />
-                <em>em coletivo.</em>
+                Conhecimento se faz <em>em coletivo.</em>
               </h2>
             </div>
-            <Link className="arrow-link" href="#contato">
-              Ver todos os integrantes <span>↗</span>
+            <Link className="arrow-link" href="/integrantes">
+              Ver todos os {INTEGRANTES.length} integrantes <span>↗</span>
             </Link>
           </div>
-          <div className="people-placeholder">
-            <div className="avatar-stack">
-              <span>F</span>
-              <span>O</span>
-              <span>R</span>
-              <span>+</span>
-            </div>
-            <div>
-              <h3>Pesquisadoras, pesquisadores e estudantes</h3>
-              <p>
-                Em breve: perfis, áreas de atuação e links para o Currículo
-                Lattes.
-              </p>
-            </div>
-            <Link
-              href="#contato"
-              className="round-arrow"
-              aria-label="Entre em contato"
-            >
-              ↗
+
+          <div className="people-preview-grid">
+            {PREVIEW_MEMBERS.map((person) => (
+              <Link
+                key={person.id}
+                href="/integrantes"
+                className="people-mini-card"
+              >
+                <span className="member-avatar" aria-hidden="true">
+                  {person.iniciais}
+                </span>
+                <div>
+                  <h3>{person.nome}</h3>
+                  <p>
+                    {person.titulacao} · {person.instituicao}
+                  </p>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          <div className="people-summary-bar">
+            <span>
+              + {REMAINING_COUNT} integrantes com biografia, e-mail e Currículo
+              Lattes
+            </span>
+            <Link className="button button-green" href="/integrantes">
+              Explorar por abas (Doutores, Pós-graduação e Rede) <span>↗</span>
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="news-section section-pad" id="noticias">
-        <div className="container news-grid">
-          <div>
-            <p className="eyebrow eyebrow-green">
-              <span className="eyebrow-dot"></span> Acompanhe
-            </p>
-            <h2>
-              Notícias e
-              <br />
-              <em>encontros.</em>
-            </h2>
-            <p className="news-copy">
-              Novidades, eventos e atividades do grupo em um só lugar.
-            </p>
-            <Link className="arrow-link" href="#contato">
-              Ver todas as notícias <span>↗</span>
-            </Link>
-          </div>
+      <section className="updates-section section-pad" id="noticias">
+        <div className="container updates-grid">
           <div className="news-empty">
-            <span className="news-date">EM BREVE</span>
+            <span className="news-date">NOTÍCIAS E ENCONTROS</span>
             <h3>Novidades do grupo</h3>
             <p>
-              Esta área será atualizada com notícias, eventos e atividades do
-              FORPINCLUSAO.
+              Espaço reservado para divulgação de eventos, seminários e
+              atividades do FORPINCLUSAO.
             </p>
-            <span className="news-arrow">↗</span>
+            <Link className="arrow-link" href="#contato">
+              Enviar informação <span>↗</span>
+            </Link>
           </div>
-        </div>
-      </section>
 
-      <section className="gallery-section section-pad" id="painel">
-        <div className="container gallery-inner">
-          <div>
-            <p className="eyebrow">
-              <span className="eyebrow-dot"></span> Painel do grupo
-            </p>
-            <h2>
-              Pesquisa também
-              <br />é feita de <em>encontros.</em>
-            </h2>
-            <p>
-              Fotos de atividades, eventos e momentos de troca do FORPINCLUSAO.
-            </p>
-          </div>
-          <div className="gallery-visual">
+          <div className="gallery-visual" id="painel">
             <span className="gallery-sun">✳</span>
             <div className="gallery-shape shape-one"></div>
             <div className="gallery-shape shape-two"></div>
-            <span className="gallery-label">MEMÓRIAS EM CONSTRUÇÃO</span>
-            <span className="gallery-num">01 — ∞</span>
+            <span className="gallery-label">PAINEL · MEMÓRIAS EM CONSTRUÇÃO</span>
+            <p className="gallery-caption">
+              Encontros, fotos e registros do grupo serão reunidos aqui.
+            </p>
           </div>
         </div>
       </section>
@@ -465,9 +410,7 @@ export default function Home() {
               <span className="eyebrow-dot"></span> Vamos conversar?
             </p>
             <h2>
-              Ideias crescem
-              <br />
-              quando são <em>partilhadas.</em>
+              Ideias crescem quando são <em>partilhadas.</em>
             </h2>
           </div>
           <a
