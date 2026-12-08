@@ -141,8 +141,8 @@ export default function Home() {
               <li>
                 <strong>Argentina</strong>
                 <span>
-                  Universidade de La Plata · supervisão da Profa. Dra. Sofia
-                  Thisted (Núcleo Argentina)
+                  Universidade Nacional de La Plata (UNLP) · supervisão da
+                  Profa. Dra. Sofía Irene Thisted (CNPq nº 16/2024)
                 </span>
               </li>
             </ul>
