@@ -71,6 +71,7 @@ export const INTEGRANTES: Integrante[] = [
     categoria: "pesquisadores",
     rede: "brasil",
     bio: "Doutora em Educação pela Universidade Estadual do Ceará (UECE) e Mestra em Educação pela Universidade Federal do Ceará (UFC). Especialista em Educação Inclusiva e Atendimento Educacional Especializado. Formadora de professores no CREACE e integrante do grupo de pesquisa FORPInclusão.",
+    email: "adelaideoliveira1975@gmail.com",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/2306541032452849",
   },
   {
