@@ -80,22 +80,26 @@ a {
 }
 
 .utility {
-  height: 32px;
+  min-height: 32px;
+  padding: 6px 0;
   background: var(--deep);
   color: #e6eee6;
   font-size: 11px;
-  letter-spacing: .04em;
+  line-height: 1.35;
+  letter-spacing: .03em;
 }
 
 .utility-inner {
-  height: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
 }
 
 .utility a {
   color: #fff;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .header-main {
@@ -1261,7 +1265,7 @@ h2 em {
   .main-nav {
     display: none;
     position: absolute;
-    top: 106px;
+    top: 100%;
     left: 0;
     right: 0;
     background: var(--paper);

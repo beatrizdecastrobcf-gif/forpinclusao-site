@@ -21,7 +21,10 @@ export function Header() {
     <header className="site-header">
       <div className="utility">
         <div className="container utility-inner">
-          <span>Grupo de Pesquisa · Educação e inclusão</span>
+          <span>
+            Grupo de Pesquisa Formação de Professores e Inclusão na Perspectiva
+            da Psicologia Histórico-Cultural
+          </span>
           <Link href="/#contato">
             Fale com o grupo <span aria-hidden="true">↗</span>
           </Link>
