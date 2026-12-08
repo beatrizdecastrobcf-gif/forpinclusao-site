@@ -9,7 +9,7 @@ const NAV_ITEMS = [
   { href: "/#podcast", label: "Podcast" },
   { href: "/acervo", label: "Acervo" },
   { href: "/integrantes", label: "Integrantes" },
-  { href: "/#observatorio", label: "Rede" },
+  { href: "/noticias", label: "Notícias" },
 ];
 
 export function Header() {

@@ -6,6 +6,7 @@ const FOOTER_LINKS = [
   { href: "/podcast", label: "Podcast" },
   { href: "/acervo", label: "Acervo" },
   { href: "/integrantes", label: "Integrantes" },
+  { href: "/noticias", label: "Notícias" },
   { href: "/#contato", label: "Contato" },
 ];
 
