@@ -19,7 +19,8 @@ export default function IntegrantesPage() {
               ← Voltar para a página inicial
             </Link>
             <p className="eyebrow eyebrow-green">
-              <span className="eyebrow-dot"></span> Pessoas do FORPINCLUSAO
+              <span className="eyebrow-dot"></span> Pesquisadores/as do
+              FORPInclusão
             </p>
             <h1>
               Quem constrói o <em>FORPINCLUSAO.</em>

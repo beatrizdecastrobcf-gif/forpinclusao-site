@@ -227,7 +227,8 @@ export default function Home() {
           <div className="people-heading">
             <div>
               <p className="eyebrow eyebrow-green">
-                <span className="eyebrow-dot"></span> Pessoas do FORPINCLUSAO
+                <span className="eyebrow-dot"></span> Pesquisadores/as do
+                FORPInclusão
               </p>
               <h2>
                 Quem constrói o <em>grupo.</em>
