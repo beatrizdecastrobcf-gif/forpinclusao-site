@@ -288,7 +288,13 @@ export default function Home() {
             </div>
 
             <article className="news-card">
-              <div className="news-media">
+              <div
+                className={`news-media${
+                  LATEST_NEWS.imagemHeight / LATEST_NEWS.imagemWidth > 1.6
+                    ? " news-media-tall"
+                    : ""
+                }`}
+              >
                 <Image
                   src={LATEST_NEWS.imagem}
                   alt={LATEST_NEWS.imagemAlt}
@@ -302,11 +308,12 @@ export default function Home() {
                 <div className="podcast-badges">
                   <span className="pill">{LATEST_NEWS.categoria}</span>
                   <span className="pill pill-accent">{LATEST_NEWS.local}</span>
+                  <span className="pill">{LATEST_NEWS.data}</span>
                 </div>
                 <h3>{LATEST_NEWS.titulo}</h3>
                 <p className="news-body-text">{LATEST_NEWS.descricao}</p>
                 <Link className="button button-green" href="/noticias">
-                  Abrir aba de notícias <span>↗</span>
+                  Ver todas as {NOTICIAS.length} notícias <span>↗</span>
                 </Link>
               </div>
             </article>

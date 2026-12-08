@@ -32,31 +32,47 @@ export default function NoticiasPage() {
         </div>
 
         <div className="news-list">
-          {NOTICIAS.map((noticia, index) => (
-            <article key={noticia.id} className="news-card">
-              <div className="news-media">
-                <Image
-                  src={noticia.imagem}
-                  alt={noticia.imagemAlt}
-                  width={noticia.imagemWidth}
-                  height={noticia.imagemHeight}
-                  className="news-photo"
-                  priority={index === 0}
-                />
-              </div>
+          {NOTICIAS.map((noticia, index) => {
+            const isTallPortrait =
+              noticia.imagemHeight / noticia.imagemWidth > 1.6;
+            const paragraphs = noticia.paragrafos ?? [noticia.descricao];
 
-              <div className="news-content">
-                <div className="podcast-badges">
-                  <span className="pill">{noticia.categoria}</span>
-                  <span className="pill pill-accent">{noticia.local}</span>
-                  <span className="pill">{noticia.data}</span>
+            return (
+              <article key={noticia.id} className="news-card">
+                <div
+                  className={`news-media${
+                    isTallPortrait ? " news-media-tall" : ""
+                  }`}
+                >
+                  <Image
+                    src={noticia.imagem}
+                    alt={noticia.imagemAlt}
+                    width={noticia.imagemWidth}
+                    height={noticia.imagemHeight}
+                    className="news-photo"
+                    priority={index === 0}
+                  />
                 </div>
 
-                <h2>{noticia.titulo}</h2>
-                <p className="news-body-text">{noticia.descricao}</p>
-              </div>
-            </article>
-          ))}
+                <div className="news-content">
+                  <div className="podcast-badges">
+                    <span className="pill">{noticia.categoria}</span>
+                    <span className="pill pill-accent">{noticia.local}</span>
+                    <span className="pill">{noticia.data}</span>
+                  </div>
+
+                  <h2>{noticia.titulo}</h2>
+                  <div className="news-paragraphs">
+                    {paragraphs.map((text, pIdx) => (
+                      <p key={pIdx} className="news-body-text">
+                        {text}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>
