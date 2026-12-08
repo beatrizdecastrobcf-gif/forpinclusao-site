@@ -54,6 +54,23 @@ export const NOTICIAS: Noticia[] = [
     imagemHeight: 1024,
   },
   {
+    id: "xxviii-epen-uece-2026",
+    categoria: "Evento Científico · ANPEd Nordeste",
+    data: "4 a 7 de agosto de 2026",
+    local: "Fortaleza, CE · UECE",
+    titulo:
+      "FORPInclusão integra Comissão de Diversidade e Acessibilidade do XXVIII EPEN",
+    resumo:
+      "Grupo participou da Comissão de Diversidade, Acessibilidade e Ações Afirmativas da Reunião Científica Regional Nordeste da ANPEd, realizada na UECE.",
+    descricao:
+      "O grupo de pesquisa “Formação de Professores e Inclusão na Perspectiva da Psicologia Histórico-Cultural (FORPInclusão)” integrou a Comissão de Diversidade, Acessibilidade e Ações Afirmativas do XXVIII Encontro de Pesquisa Educacional do Nordeste (EPEN) – Reunião Científica Regional Nordeste da Associação Nacional de Pesquisa e Pós-Graduação em Educação (ANPEd), realizado nos dias 4, 5, 6 e 7 de agosto de 2026, na Universidade Estadual do Ceará. A participação da equipe reforçou o compromisso coletivo com práticas acadêmicas inclusivas, críticas e alinhadas aos princípios da democracia, da autonomia política e dos Objetivos do Desenvolvimento Sustentável (ODS), temática central desta edição.",
+    imagem: "/images/noticia-xxviii-epen-2026.jpg",
+    imagemAlt:
+      "Integrantes da Comissão de Diversidade, Acessibilidade e Ações Afirmativas e do grupo FORPInclusão reunidos em frente ao painel do XXVIII EPEN na Universidade Estadual do Ceará (UECE).",
+    imagemWidth: 1024,
+    imagemHeight: 768,
+  },
+  {
     id: "pos-doutorado-argentina-giovana",
     categoria: "Pós-doutorado · Rede Internacional",
     data: "2026",
