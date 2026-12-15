@@ -17,8 +17,8 @@ export default function Home() {
   return (
     <>
       <section className="hero section-pad" id="inicio">
-        <div className="container research-layout" id="pesquisa">
-          <div className="research-intro-col">
+        <div className="container hero-grid" id="pesquisa">
+          <div className="hero-copy">
             <p className="eyebrow eyebrow-green">
               <span className="eyebrow-dot"></span> Pesquisa em destaque ·{" "}
               {PESQUISA_INFO.chamada}
@@ -33,44 +33,6 @@ export default function Home() {
               </Link>
             </div>
           </div>
-
-          <aside className="research-network-box hero-podcast-box">
-            <span className="pill">{PODCAST_INFO.sigla} · Podcast</span>
-            <h3>{PODCAST_INFO.nome}</h3>
-            <div className="hero-podcast-list">
-              {PODCAST_EPISODES.map((ep) => (
-                <a
-                  key={ep.id}
-                  href={ep.youtubeUrl ?? "/acervo"}
-                  target={ep.youtubeUrl ? "_blank" : undefined}
-                  rel={ep.youtubeUrl ? "noopener noreferrer" : undefined}
-                  className="hero-podcast-item"
-                >
-                  {ep.image && (
-                    <Image
-                      src={ep.image}
-                      alt={ep.titulo}
-                      width={ep.imageWidth ?? 819}
-                      height={ep.imageHeight ?? 1024}
-                      className="hero-podcast-thumb"
-                    />
-                  )}
-                  <div className="hero-podcast-meta">
-                    <span className="hero-podcast-ep">
-                      {ep.numero} · {ep.acessibilidade.join(" · ")}
-                    </span>
-                    <strong>{ep.titulo}</strong>
-                  </div>
-                  <span className="hero-podcast-arrow" aria-hidden="true">
-                    ↗
-                  </span>
-                </a>
-              ))}
-            </div>
-            <Link className="arrow-link" href="/acervo">
-              Ver podcasts no Acervo <span>↗</span>
-            </Link>
-          </aside>
         </div>
       </section>
 
