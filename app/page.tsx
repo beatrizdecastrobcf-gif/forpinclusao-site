@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PodcastShowcase } from "@/components/PodcastShowcase";
 import { ACERVO_PUBLICACOES } from "@/data/acervo";
-import { INTEGRANTES } from "@/data/integrantes";
+import { GRUPO_INFO, INTEGRANTES } from "@/data/integrantes";
 import { NOTICIAS } from "@/data/noticias";
 import { PESQUISA_INFO, PESQUISA_INTEGRANTES } from "@/data/pesquisa";
 import { PODCAST_EPISODES, PODCAST_INFO } from "@/data/podcast";
@@ -20,78 +20,25 @@ export default function Home() {
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">
-              <span className="eyebrow-dot"></span> PPGE / UECE · Psicologia
-              Histórico-Cultural
+              <span className="eyebrow-dot"></span> PPGE-UECE · Psicologia
+              Histórico-Cultural · Desde {GRUPO_INFO.anoFormacao}
             </p>
             <h1>
-              Formação de professores e <em>inclusão</em> escolar.
+              Formação de professores e <em>inclusão</em> na perspectiva da
+              Psicologia Histórico-Cultural.
             </h1>
-            <p className="hero-text">
-              Grupo de pesquisa dedicado à formação docente e à educação
-              inclusiva, articulando pesquisadoras, pesquisadores e produções
-              científicas entre Brasil, Cabo Verde, Cuba e Argentina.
-            </p>
+            <p className="hero-text">{GRUPO_INFO.descricao}</p>
             <div className="hero-actions">
-              <Link className="button button-light" href="/acervo">
-                Explorar acervo <span>↗</span>
-              </Link>
-              <Link className="button button-outline" href="/quem-somos">
+              <Link className="button button-light" href="/quem-somos">
                 Quem somos ({INTEGRANTES.length} integrantes) <span>↗</span>
+              </Link>
+              <Link className="button button-outline" href="/acervo">
+                Explorar acervo (
+                {ACERVO_PUBLICACOES.length + PODCAST_EPISODES.length}){" "}
+                <span>↗</span>
               </Link>
             </div>
           </div>
-
-          <aside className="hero-showcase" aria-label="Resumo do repositório">
-            <div className="showcase-header">
-              <span>VITRINE DO REPOSITÓRIO</span>
-              <span>FORPINCLUSÃO</span>
-            </div>
-
-            <div className="showcase-stats">
-              <Link href="/integrantes" className="showcase-stat-item">
-                <strong>{INTEGRANTES.length}</strong>
-                <div>
-                  <h3>Integrantes</h3>
-                  <p>Doutores, doutorandos e mestrandos em rede</p>
-                </div>
-                <span aria-hidden="true">↗</span>
-              </Link>
-
-              <Link href="/acervo" className="showcase-stat-item">
-                <strong>
-                  {ARTIGOS.length}+{LIVROS.length}
-                </strong>
-                <div>
-                  <h3>Publicações no acervo</h3>
-                  <p>
-                    {ARTIGOS.length} artigos em periódicos e {LIVROS.length}{" "}
-                    livros publicados
-                  </p>
-                </div>
-                <span aria-hidden="true">↗</span>
-              </Link>
-
-              <Link href="#podcast" className="showcase-stat-item">
-                <strong>{PODCAST_EPISODES.length}</strong>
-                <div>
-                  <h3>Episódios do {PODCAST_INFO.sigla}</h3>
-                  <p>Podcast Diálogos Inclusivos com Libras e legendas</p>
-                </div>
-                <span aria-hidden="true">↗</span>
-              </Link>
-            </div>
-
-            <div className="showcase-footer">
-              <span>Brasil · Cabo Verde · Cuba · Argentina</span>
-              <a
-                href={PODCAST_INFO.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {PODCAST_INFO.instagramHandle} ↗
-              </a>
-            </div>
-          </aside>
         </div>
       </section>
 
@@ -99,23 +46,20 @@ export default function Home() {
         <div className="container research-layout" id="grupo">
           <div className="research-intro-col">
             <p className="eyebrow eyebrow-green">
-              <span className="eyebrow-dot"></span> Pesquisa em destaque
+              <span className="eyebrow-dot"></span> Pesquisa em destaque ·{" "}
+              {PESQUISA_INFO.chamada}
             </p>
             <h2>
-              “A formação inicial dos professores é <em>inclusiva?”</em>
+              “A formação inicial de professores(as) é <em>inclusiva?”</em>
             </h2>
-            <p className="research-desc">
-              Estudo coletivo entre Brasil, Argentina, Cuba e Cabo Verde sobre
-              políticas, currículos e condições concretas que fortalecem a
-              educação inclusiva nas escolas e universidades.
-            </p>
+            <p className="research-desc">{PESQUISA_INFO.descricao}</p>
             <div className="research-actions">
               <Link className="button button-green" href="/pesquisa">
                 Ver pesquisa e {PESQUISA_INTEGRANTES.length} integrantes{" "}
                 <span>↗</span>
               </Link>
-              <Link className="arrow-link" href="/podcast">
-                Ouvir episódios relacionados <span>↗</span>
+              <Link className="arrow-link" href="/acervo">
+                Ver podcasts no Acervo <span>↗</span>
               </Link>
             </div>
           </div>
@@ -145,11 +89,13 @@ export default function Home() {
                 <span className="eyebrow-dot"></span> Acervo acadêmico
               </p>
               <h2>
-                Artigos e livros <em>publicados.</em>
+                Artigos, livros e <em>podcasts.</em>
               </h2>
             </div>
             <Link className="arrow-link" href="/acervo">
-              Explorar todo o acervo ({ACERVO_PUBLICACOES.length}) <span>↗</span>
+              Explorar todo o acervo (
+              {ACERVO_PUBLICACOES.length + PODCAST_EPISODES.length}){" "}
+              <span>↗</span>
             </Link>
           </div>
 
@@ -219,7 +165,7 @@ export default function Home() {
                 Quem constrói o <em>grupo.</em>
               </h2>
             </div>
-            <Link className="arrow-link" href="/integrantes">
+            <Link className="arrow-link" href="/quem-somos">
               Ver todos os {INTEGRANTES.length} integrantes <span>↗</span>
             </Link>
           </div>
@@ -228,7 +174,7 @@ export default function Home() {
             {PREVIEW_MEMBERS.map((person) => (
               <Link
                 key={person.id}
-                href="/integrantes"
+                href="/quem-somos"
                 className="people-mini-card"
               >
                 <span className="member-avatar" aria-hidden="true">
@@ -247,7 +193,7 @@ export default function Home() {
 
           <div className="people-summary-bar">
             <span>
-              Doutores(as), mestres, doutorandos, mestrandos e graduanda com
+              Líder do grupo, pesquisadores(as) e integrantes em formação com
               biografia e Currículo Lattes.
             </span>
             <Link className="button button-green" href="/quem-somos">
