@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { IntegrantesTabs } from "@/components/IntegrantesTabs";
+import { GRUPO_INFO, INTEGRANTES } from "@/data/integrantes";
 
 export const metadata: Metadata = {
   title: "Quem somos | FORPINCLUSAO",
   description:
-    "Conheça o Grupo de Pesquisa Formação de Professores e Inclusão na Perspectiva da Psicologia Histórico-Cultural (FORPInclusão).",
+    "Grupo de Pesquisa Formação de Professores e Inclusão na Perspectiva da Psicologia Histórico-Cultural (FORPInclusão), vinculado ao PPGE-UECE.",
 };
 
 export default function QuemSomosPage() {
@@ -17,21 +19,63 @@ export default function QuemSomosPage() {
               ← Voltar para a página inicial
             </Link>
             <p className="eyebrow eyebrow-green">
-              <span className="eyebrow-dot"></span> FORPInclusão
+              <span className="eyebrow-dot"></span> Grupo de Pesquisa ·{" "}
+              {GRUPO_INFO.sigla}
             </p>
             <h1>
               Quem <em>somos.</em>
             </h1>
           </div>
-        </div>
-
-        <div className="acervo-empty">
-          <h3>Seção em organização</h3>
-          <p>
-            As informações institucionais e a história do grupo serão
-            adicionadas em breve nesta página.
+          <p className="members-page-lede">
+            {GRUPO_INFO.nome} · {INTEGRANTES.length} integrantes em rede entre
+            Brasil, Argentina, Cabo Verde e Cuba.
           </p>
         </div>
+
+        <div className="pesquisa-overview-grid">
+          <article className="pesquisa-desc-card">
+            <span className="pill">Descrição do grupo</span>
+            <h2>{GRUPO_INFO.nome}</h2>
+            <p>{GRUPO_INFO.descricao}</p>
+          </article>
+
+          <aside className="research-network-box">
+            <span className="pill pill-accent">Ficha do grupo</span>
+            <h3>Identificação institucional</h3>
+            <ul className="network-list">
+              <li>
+                <strong>Líder</strong>
+                <span>{GRUPO_INFO.lider}</span>
+              </li>
+              <li>
+                <strong>Formação</strong>
+                <span>Ano de {GRUPO_INFO.anoFormacao}</span>
+              </li>
+              <li>
+                <strong>Vinculação</strong>
+                <span>{GRUPO_INFO.vinculo}</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div className="pesquisa-team-heading">
+          <div>
+            <p className="eyebrow eyebrow-green">
+              <span className="eyebrow-dot"></span> Pesquisadores/as do{" "}
+              {GRUPO_INFO.sigla}
+            </p>
+            <h2>
+              Integrantes do <em>grupo.</em>
+            </h2>
+          </div>
+          <p className="pesquisa-team-note">
+            Conheça também a equipe exclusiva da pesquisa internacional em{" "}
+            <Link href="/pesquisa">Pesquisa ↗</Link>
+          </p>
+        </div>
+
+        <IntegrantesTabs />
       </div>
     </section>
   );

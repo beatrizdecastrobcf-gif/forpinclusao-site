@@ -1244,6 +1244,11 @@ h2 em {
   align-self: flex-start;
 }
 
+.pesquisa-desc-card h2 {
+  font-size: clamp(20px, 2.2vw, 26px);
+  line-height: 1.25;
+}
+
 .pesquisa-desc-card p {
   font-size: 14.5px;
   line-height: 1.7;

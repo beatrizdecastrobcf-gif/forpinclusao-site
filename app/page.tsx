@@ -35,8 +35,8 @@ export default function Home() {
               <Link className="button button-light" href="/acervo">
                 Explorar acervo <span>↗</span>
               </Link>
-              <Link className="button button-outline" href="/integrantes">
-                Conhecer {INTEGRANTES.length} integrantes <span>↗</span>
+              <Link className="button button-outline" href="/quem-somos">
+                Quem somos ({INTEGRANTES.length} integrantes) <span>↗</span>
               </Link>
             </div>
           </div>
@@ -246,11 +246,12 @@ export default function Home() {
 
           <div className="people-summary-bar">
             <span>
-              Doutores, pós-doutorandos, doutorandos e mestrandos com biografia,
-              e-mail e Currículo Lattes.
+              Doutores(as), mestres, doutorandos, mestrandos e graduanda com
+              biografia e Currículo Lattes.
             </span>
-            <Link className="button button-green" href="/integrantes">
-              Filtrar os {INTEGRANTES.length} integrantes por abas <span>↗</span>
+            <Link className="button button-green" href="/quem-somos">
+              Ver grupo e {INTEGRANTES.length} integrantes por abas{" "}
+              <span>↗</span>
             </Link>
           </div>
         </div>

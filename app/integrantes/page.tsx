@@ -6,7 +6,7 @@ import { INTEGRANTES } from "@/data/integrantes";
 export const metadata: Metadata = {
   title: "Integrantes | FORPINCLUSAO",
   description:
-    "Conheça pesquisadoras, pesquisadores, doutorandos e mestrandos do grupo FORPINCLUSAO no Brasil, Cabo Verde e Cuba.",
+    "Conheça pesquisadoras, pesquisadores, doutorandos, mestrandos e graduanda do grupo FORPINCLUSAO no Brasil, Argentina, Cabo Verde e Cuba.",
 };
 
 export default function IntegrantesPage() {
@@ -28,8 +28,8 @@ export default function IntegrantesPage() {
           </div>
           <p className="members-page-lede">
             {INTEGRANTES.length} integrantes em diálogo entre instituições do
-            Brasil, Cabo Verde e Cuba na pesquisa sobre formação docente e
-            inclusão.
+            Brasil, Argentina, Cabo Verde e Cuba na pesquisa sobre formação
+            docente e inclusão.
           </p>
         </div>
 

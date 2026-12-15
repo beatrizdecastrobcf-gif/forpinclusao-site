@@ -3,19 +3,19 @@
 import { useState } from "react";
 import { INTEGRANTES, type Integrante } from "@/data/integrantes";
 
-type TabId = "todos" | "pesquisadores" | "pos-graduacao" | "internacional";
+type TabId = "todos" | "pesquisadores" | "em-formacao" | "internacional";
 
 const TABS: { id: TabId; label: string; count: number }[] = [
   { id: "todos", label: "Todos", count: INTEGRANTES.length },
   {
     id: "pesquisadores",
-    label: "Doutores e Pós-doutores",
+    label: "Doutores(as) e Mestres",
     count: INTEGRANTES.filter((i) => i.categoria === "pesquisadores").length,
   },
   {
-    id: "pos-graduacao",
-    label: "Doutorandos e Mestrandos",
-    count: INTEGRANTES.filter((i) => i.categoria === "pos-graduacao").length,
+    id: "em-formacao",
+    label: "Pós-graduação e Graduação",
+    count: INTEGRANTES.filter((i) => i.categoria === "em-formacao").length,
   },
   {
     id: "internacional",
@@ -65,7 +65,10 @@ export function IntegrantesTabs() {
                 {person.iniciais}
               </span>
               <div>
-                <span className="member-role">{person.titulacao}</span>
+                <span className="member-role">
+                  {person.papel ? `${person.papel} · ` : ""}
+                  {person.titulacao}
+                </span>
                 <h3>{person.nome}</h3>
                 <span className="member-inst">{person.instituicao}</span>
               </div>
