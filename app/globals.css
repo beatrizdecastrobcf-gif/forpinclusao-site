@@ -310,6 +310,10 @@ h2 em {
   margin-bottom: 0;
 }
 
+.hero-text + .hero-text {
+  margin-top: 14px;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;

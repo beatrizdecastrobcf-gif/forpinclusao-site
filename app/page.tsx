@@ -27,15 +27,14 @@ export default function Home() {
               Formação de professores e <em>inclusão</em> na perspectiva da
               Psicologia Histórico-Cultural.
             </h1>
-            <p className="hero-text">{GRUPO_INFO.descricao}</p>
+            {GRUPO_INFO.descricaoParagrafos.map((paragrafo) => (
+              <p key={paragrafo} className="hero-text">
+                {paragrafo}
+              </p>
+            ))}
             <div className="hero-actions">
-              <Link className="button button-light" href="/quem-somos">
-                Quem somos ({INTEGRANTES.length} integrantes) <span>↗</span>
-              </Link>
-              <Link className="button button-outline" href="/acervo">
-                Explorar acervo (
-                {ACERVO_PUBLICACOES.length + PODCAST_EPISODES.length}){" "}
-                <span>↗</span>
+              <Link className="button button-light" href="/pesquisa">
+                Conheça a pesquisa <span>↗</span>
               </Link>
             </div>
           </div>
