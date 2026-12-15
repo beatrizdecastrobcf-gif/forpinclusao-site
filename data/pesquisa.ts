@@ -17,6 +17,11 @@ export const PESQUISA_INFO = {
     "A formação inicial de professores(as) é inclusiva? Estudo e diálogo entre as realidades do Brasil, Argentina, Cuba e Cabo Verde",
   descricao:
     "A proposta “A formação inicial de professores(as) é inclusiva? Estudo e diálogo entre as realidades do Brasil, Argentina, Cuba e Cabo Verde” articula experiências e estudos de pesquisadores(as) vinculados(as) às instituições de Educação Superior, integrados a grupos e redes de pesquisa, além de comporem cursos de graduação e programas de pós-graduação stricto sensu situados no Brasil, Argentina, Cuba e Cabo Verde. Dentre seus principais objetivos, almeja compreender a perspectiva da inclusão que permeia a formação inicial de professores(as), considerando as dimensões do currículo dos cursos de graduação, das políticas de formação e das práticas pedagógicas na Educação Superior, nas realidades brasileira, argentina, cubana e caboverdiana.",
+  descricaoParagrafos: [
+    "A proposta “A formação inicial de professores(as) é inclusiva?",
+    "Estudo e diálogo entre as realidades do Brasil, Argentina, Cuba e Cabo Verde” articula experiências e estudos de pesquisadores(as) vinculados(as) às instituições de Educação Superior, integrados a grupos e redes de pesquisa, além de comporem cursos de graduação e programas de pós-graduação stricto sensu situados no Brasil, Argentina, Cuba e Cabo Verde.",
+    "Dentre seus principais objetivos, almeja compreender a perspectiva da inclusão que permeia a formação inicial de professores(as), considerando as dimensões do currículo dos cursos de graduação, das políticas de formação e das práticas pedagógicas na Educação Superior, nas realidades brasileira, argentina, cubana e caboverdiana.",
+  ],
   paisesInstituicoes: [
     {
       pais: "Brasil",

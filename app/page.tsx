@@ -26,7 +26,11 @@ export default function Home() {
             <h1>
               “A formação inicial de professores(as) é <em>inclusiva?”</em>
             </h1>
-            <p className="research-desc">{PESQUISA_INFO.descricao}</p>
+            {PESQUISA_INFO.descricaoParagrafos.map((paragrafo) => (
+              <p key={paragrafo} className="research-desc">
+                {paragrafo}
+              </p>
+            ))}
             <div className="research-actions">
               <Link className="button button-green" href="/pesquisa">
                 Ver pesquisa e integrantes <span>↗</span>
