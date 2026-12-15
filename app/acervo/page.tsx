@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { AcervoTabs } from "@/components/AcervoTabs";
 import { ACERVO_PUBLICACOES } from "@/data/acervo";
+import { PODCAST_EPISODES } from "@/data/podcast";
 
 export const metadata: Metadata = {
   title: "Acervo e Publicações | FORPINCLUSAO",
   description:
-    "Produções acadêmicas do grupo FORPINCLUSAO: artigos completos publicados em periódicos, livros organizados, teses, dissertações e textos da pesquisa.",
+    "Produções acadêmicas do grupo FORPINCLUSAO: artigos completos publicados em periódicos, livros organizados, podcasts, teses, dissertações e textos da pesquisa.",
 };
 
 export default function AcervoPage() {
@@ -16,6 +17,7 @@ export default function AcervoPage() {
   const livrosCount = ACERVO_PUBLICACOES.filter(
     (p) => p.categoria === "livros"
   ).length;
+  const podcastsCount = PODCAST_EPISODES.length;
 
   return (
     <section className="members-page section-pad">
@@ -33,8 +35,9 @@ export default function AcervoPage() {
             </h1>
           </div>
           <p className="members-page-lede">
-            {artigosCount} artigos completos em periódicos e {livrosCount}{" "}
-            livros publicados, organizados por tipo de produção acadêmica.
+            {artigosCount} artigos completos em periódicos, {livrosCount} livros
+            publicados e {podcastsCount} episódios do podcast POD-DI, organizados
+            por categoria.
           </p>
         </div>
 

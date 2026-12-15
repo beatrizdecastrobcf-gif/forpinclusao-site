@@ -1272,6 +1272,31 @@ h2 em {
   border-bottom: 1px solid var(--leaf);
 }
 
+.acervo-podcasts-block {
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.acervo-subhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.acervo-subhead h2 {
+  font-size: clamp(22px, 2.5vw, 30px);
+}
+
+.acervo-subhead p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .container { width: min(100% - 42px, 720px); }

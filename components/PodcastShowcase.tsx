@@ -118,8 +118,8 @@ export function PodcastShowcase() {
                   Ver detalhes e acessibilidade <span>↗</span>
                 </Link>
               )}
-              <Link className="arrow-link" href="/podcast">
-                Página completa do POD-DI <span>↗</span>
+              <Link className="arrow-link" href="/acervo">
+                Ver podcasts no Acervo <span>↗</span>
               </Link>
             </div>
           </div>
