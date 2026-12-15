@@ -16,40 +16,16 @@ const LATEST_NEWS = NOTICIAS[0];
 export default function Home() {
   return (
     <>
-      <section className="hero" id="inicio">
-        <div className="container hero-grid">
-          <div className="hero-copy">
-            <p className="eyebrow">
-              <span className="eyebrow-dot"></span> PPGE-UECE
-            </p>
-            <h1>
-              Formação de professores e <em>inclusão</em> na perspectiva da
-              Psicologia Histórico-Cultural.
-            </h1>
-            {GRUPO_INFO.descricaoParagrafos.map((paragrafo) => (
-              <p key={paragrafo} className="hero-text">
-                {paragrafo}
-              </p>
-            ))}
-            <div className="hero-actions">
-              <Link className="button button-light" href="/pesquisa">
-                Conheça a pesquisa <span>↗</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="research-section section-pad" id="pesquisa">
-        <div className="container research-layout" id="grupo">
+      <section className="hero section-pad" id="inicio">
+        <div className="container research-layout" id="pesquisa">
           <div className="research-intro-col">
             <p className="eyebrow eyebrow-green">
               <span className="eyebrow-dot"></span> Pesquisa em destaque ·{" "}
               {PESQUISA_INFO.chamada}
             </p>
-            <h2>
+            <h1>
               “A formação inicial de professores(as) é <em>inclusiva?”</em>
-            </h2>
+            </h1>
             <p className="research-desc">{PESQUISA_INFO.descricao}</p>
             <div className="research-actions">
               <Link className="button button-green" href="/pesquisa">
@@ -73,6 +49,30 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="research-section section-pad" id="grupo">
+        <div className="container hero-grid">
+          <div className="hero-copy">
+            <p className="eyebrow">
+              <span className="eyebrow-dot"></span> PPGE-UECE
+            </p>
+            <h2>
+              Formação de professores e <em>inclusão</em> na perspectiva da
+              Psicologia Histórico-Cultural.
+            </h2>
+            {GRUPO_INFO.descricaoParagrafos.map((paragrafo) => (
+              <p key={paragrafo} className="hero-text">
+                {paragrafo}
+              </p>
+            ))}
+            <div className="hero-actions">
+              <Link className="button button-light" href="/pesquisa">
+                Conheça a pesquisa <span>↗</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
