@@ -4,7 +4,7 @@ import { PodcastShowcase } from "@/components/PodcastShowcase";
 import { ACERVO_PUBLICACOES } from "@/data/acervo";
 import { GRUPO_INFO, INTEGRANTES } from "@/data/integrantes";
 import { NOTICIAS } from "@/data/noticias";
-import { PESQUISA_INFO, PESQUISA_INTEGRANTES } from "@/data/pesquisa";
+import { PESQUISA_INFO } from "@/data/pesquisa";
 import { PODCAST_EPISODES, PODCAST_INFO } from "@/data/podcast";
 
 const ARTIGOS = ACERVO_PUBLICACOES.filter((p) => p.categoria === "artigos");
@@ -29,11 +29,7 @@ export default function Home() {
             <p className="research-desc">{PESQUISA_INFO.descricao}</p>
             <div className="research-actions">
               <Link className="button button-green" href="/pesquisa">
-                Ver pesquisa e {PESQUISA_INTEGRANTES.length} integrantes{" "}
-                <span>↗</span>
-              </Link>
-              <Link className="arrow-link" href="/acervo">
-                Ver podcasts no Acervo <span>↗</span>
+                Ver pesquisa e integrantes <span>↗</span>
               </Link>
             </div>
           </div>
