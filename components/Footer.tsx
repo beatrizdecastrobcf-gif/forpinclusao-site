@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const FOOTER_LINKS = [
-  { href: "/#pesquisa", label: "Pesquisa" },
+  { href: "/pesquisa", label: "Pesquisa" },
   { href: "/podcast", label: "Podcast" },
   { href: "/acervo", label: "Acervo" },
   { href: "/integrantes", label: "Integrantes" },

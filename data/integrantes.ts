@@ -61,6 +61,7 @@ export const INTEGRANTES: Integrante[] = [
     rede: "brasil",
     bio: "Doutora e Mestra em Educação Brasileira pela Universidade Federal do Ceará (UFC). Professora adjunta do curso de Pedagogia da Universidade Estadual do Ceará (UECE). Especialista em Educação Inclusiva, Psicopedagogia e Psicomotricidade (UECE). Coordenadora do Coletivo Mapinduzi (CED/UECE). Interesses: educação inclusiva, relações étnico-raciais, gênero e diversidade.",
     email: "juliana.santana@uece.br",
+    lattes: "http://lattes.cnpq.br/7218143551127362",
   },
   {
     id: "adelaide-neta",

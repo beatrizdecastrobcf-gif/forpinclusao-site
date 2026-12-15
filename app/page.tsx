@@ -4,6 +4,7 @@ import { PodcastShowcase } from "@/components/PodcastShowcase";
 import { ACERVO_PUBLICACOES } from "@/data/acervo";
 import { INTEGRANTES } from "@/data/integrantes";
 import { NOTICIAS } from "@/data/noticias";
+import { PESQUISA_INFO, PESQUISA_INTEGRANTES } from "@/data/pesquisa";
 import { PODCAST_EPISODES, PODCAST_INFO } from "@/data/podcast";
 
 const ARTIGOS = ACERVO_PUBLICACOES.filter((p) => p.categoria === "artigos");
@@ -109,8 +110,9 @@ export default function Home() {
               educação inclusiva nas escolas e universidades.
             </p>
             <div className="research-actions">
-              <Link className="button button-green" href="/integrantes">
-                Ver equipe da pesquisa <span>↗</span>
+              <Link className="button button-green" href="/pesquisa">
+                Ver pesquisa e {PESQUISA_INTEGRANTES.length} integrantes{" "}
+                <span>↗</span>
               </Link>
               <Link className="arrow-link" href="/podcast">
                 Ouvir episódios relacionados <span>↗</span>
@@ -122,29 +124,12 @@ export default function Home() {
             <span className="pill">Observatório e rede</span>
             <h3>Países e instituições participantes</h3>
             <ul className="network-list">
-              <li>
-                <strong>Brasil</strong>
-                <span>
-                  UECE, UFC, UVA, CREACE, GEPENCI, EDUCAS e redes municipais
-                </span>
-              </li>
-              <li>
-                <strong>Cabo Verde</strong>
-                <span>
-                  Universidade de Cabo Verde e Escola Universitária Católica
-                </span>
-              </li>
-              <li>
-                <strong>Cuba</strong>
-                <span>Universidade de Ciego de Ávila (UNICA)</span>
-              </li>
-              <li>
-                <strong>Argentina</strong>
-                <span>
-                  Universidade Nacional de La Plata (UNLP) · supervisão da
-                  Profa. Dra. Sofía Irene Thisted (CNPq nº 16/2024)
-                </span>
-              </li>
+              {PESQUISA_INFO.paisesInstituicoes.map((item) => (
+                <li key={item.pais}>
+                  <strong>{item.pais}</strong>
+                  <span>{item.instituicoes}</span>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

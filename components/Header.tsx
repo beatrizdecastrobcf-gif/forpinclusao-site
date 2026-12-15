@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 
 const NAV_ITEMS = [
-  { href: "/#pesquisa", label: "Pesquisa" },
+  { href: "/pesquisa", label: "Pesquisa" },
   { href: "/#podcast", label: "Podcast" },
   { href: "/acervo", label: "Acervo" },
   { href: "/integrantes", label: "Integrantes" },
