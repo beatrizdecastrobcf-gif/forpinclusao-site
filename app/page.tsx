@@ -20,8 +20,7 @@ export default function Home() {
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">
-              <span className="eyebrow-dot"></span> PPGE-UECE · Psicologia
-              Histórico-Cultural · Desde {GRUPO_INFO.anoFormacao}
+              <span className="eyebrow-dot"></span> PPGE-UECE
             </p>
             <h1>
               Formação de professores e <em>inclusão</em> na perspectiva da
