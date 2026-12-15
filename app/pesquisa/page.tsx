@@ -64,7 +64,7 @@ export default function PesquisaPage() {
           <p className="pesquisa-team-note">
             Nem todos os membros do grupo FORPInclusão integram esta pesquisa.
             Para conhecer o grupo completo, acesse{" "}
-            <Link href="/integrantes">Integrantes do grupo ↗</Link>
+            <Link href="/quem-somos">Quem somos ↗</Link>
           </p>
         </div>
 

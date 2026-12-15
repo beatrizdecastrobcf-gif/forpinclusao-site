@@ -75,9 +75,11 @@ export function PesquisaTabs() {
                 {person.iniciais}
               </span>
               <div>
-                <span className="member-role">
-                  {person.papel ?? "Pesquisador(a)"} · {person.pais}
-                </span>
+                {person.papel && (
+                  <span className="member-role">
+                    {person.papel} · {person.pais}
+                  </span>
+                )}
                 <h3>{person.nome}</h3>
                 <span className="member-inst">{person.instituicao}</span>
               </div>
