@@ -237,7 +237,8 @@ export default function Home() {
                 <div>
                   <h3>{person.nome}</h3>
                   <p>
-                    {person.titulacao} · {person.instituicao}
+                    {person.papel ? `${person.papel} · ` : ""}
+                    {person.instituicao}
                   </p>
                 </div>
               </Link>

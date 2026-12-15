@@ -65,10 +65,9 @@ export function IntegrantesTabs() {
                 {person.iniciais}
               </span>
               <div>
-                <span className="member-role">
-                  {person.papel ? `${person.papel} · ` : ""}
-                  {person.titulacao}
-                </span>
+                {person.papel && (
+                  <span className="member-role">{person.papel}</span>
+                )}
                 <h3>{person.nome}</h3>
                 <span className="member-inst">{person.instituicao}</span>
               </div>

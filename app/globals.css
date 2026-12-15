@@ -995,7 +995,7 @@ h2 em {
 
 .member-top {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 14px;
 }
 
