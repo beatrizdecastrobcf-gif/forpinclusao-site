@@ -6,6 +6,7 @@ const FOOTER_LINKS = [
   { href: "/pesquisa", label: "Pesquisa" },
   { href: "/acervo", label: "Acervo" },
   { href: "/noticias", label: "Notícias" },
+  { href: "/observatorio", label: "Observatório" },
   { href: "/#contato", label: "Contato" },
 ];
 
