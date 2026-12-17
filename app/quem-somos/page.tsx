@@ -55,6 +55,12 @@ export default function QuemSomosPage() {
                 <strong>Vinculação</strong>
                 <span>{GRUPO_INFO.vinculo}</span>
               </li>
+              <li>
+                <strong>Contato</strong>
+                <span>
+                  <a href={`mailto:${GRUPO_INFO.email}`}>{GRUPO_INFO.email}</a>
+                </span>
+              </li>
             </ul>
           </aside>
         </div>

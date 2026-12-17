@@ -261,9 +261,9 @@ export default function Home() {
             </a>
             <a
               className="button button-dark-outline"
-              href="mailto:contato@forpinclusao.org.br"
+              href={`mailto:${GRUPO_INFO.email}`}
             >
-              contato@forpinclusao.org.br <span>↗</span>
+              {GRUPO_INFO.email} <span>↗</span>
             </a>
           </div>
         </div>

@@ -22,6 +22,7 @@ export const GRUPO_INFO = {
   anoFormacao: "2024",
   vinculo:
     "Programa de Pós-Graduação em Educação (PPGE-UECE) · Linha de Pesquisa B – Desenvolvimento Profissional e Educação · Núcleo 1 – Desenvolvimento Docente, Currículo e Inovação",
+  email: "grupodepesquisaforpinclusao@gmail.com",
   descricao:
     "O grupo tem como foco o estudo da formação de professores em diferentes níveis de ensino e da inclusão de pessoas com deficiência, na perspectiva da Psicologia Histórico-Cultural. Desenvolve estudos e pesquisas nas temáticas relacionadas à formação de professores, à educação especial inclusiva, à identidade docente e ao desenvolvimento profissional docente e está vinculado ao Programa de Pós-Graduação em Educação (PPGE-UECE), na linha de pesquisa B – Desenvolvimento Profissional e Educação e no Núcleo 1 – Desenvolvimento Docente, Currículo e Inovação.",
   descricaoParagrafos: [
