@@ -23,7 +23,7 @@ export default function PodcastPage() {
               {PODCAST_INFO.vinculo}
             </p>
             <h1>
-              Podcast <em>Diálogos Inclusivos.</em>
+              Podcast: POD_Di - <em>Diálogos Inclusivos</em>
             </h1>
           </div>
           <p className="members-page-lede">

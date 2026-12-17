@@ -20,7 +20,7 @@ export function PodcastShowcase() {
               {PODCAST_INFO.vinculo}
             </p>
             <h2>
-              Podcast <em>Diálogos Inclusivos.</em>
+              Podcast: POD_Di - <em>Diálogos Inclusivos</em>
             </h2>
           </div>
 
