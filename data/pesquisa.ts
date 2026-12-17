@@ -247,4 +247,13 @@ export const PESQUISA_INTEGRANTES: PesquisaIntegrante[] = [
     perfilUrl: "https://busca-cv-lattes.cnpq.br/curriculo/2512522649962067",
     perfilTipo: "Currículo Lattes",
   },
+  {
+    id: "maria-maiara-patricio",
+    nome: "Maria Maiara Sousa Patricio",
+    iniciais: "MP",
+    instituicao: "Universidade Estadual do Ceará (UECE)",
+    pais: "Brasil",
+    perfilUrl: "http://lattes.cnpq.br/5258395883831187",
+    perfilTipo: "Currículo Lattes",
+  },
 ];

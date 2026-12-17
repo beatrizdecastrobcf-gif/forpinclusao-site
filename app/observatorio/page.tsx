@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ObservatorioTabs from "@/components/ObservatorioTabs";
-import { OBSERVATORIO_DOCUMENTOS } from "@/data/observatorio";
 
 export const metadata: Metadata = {
   title: "Observatório | FORPINCLUSAO",
@@ -10,17 +9,6 @@ export const metadata: Metadata = {
 };
 
 export default function ObservatorioPage() {
-  const totalDocumentos = OBSERVATORIO_DOCUMENTOS.length;
-  const totalEducacaoEspecial = OBSERVATORIO_DOCUMENTOS.filter(
-    (doc) => doc.eixo === "educacao-especial"
-  ).length;
-  const totalNacional = OBSERVATORIO_DOCUMENTOS.filter(
-    (doc) => doc.eixo === "formacao-nacional"
-  ).length;
-  const totalInternacional = OBSERVATORIO_DOCUMENTOS.filter(
-    (doc) => doc.eixo === "formacao-internacional"
-  ).length;
-
   return (
     <section className="members-page section-pad">
       <div className="container">
@@ -36,12 +24,6 @@ export default function ObservatorioPage() {
               Observatório<em>.</em>
             </h1>
           </div>
-          <p className="members-page-lede">
-            Repositório documental com {totalDocumentos} marcos legais e
-            normativos organizados em Educação Especial ({totalEducacaoEspecial}
-            ), Formação Docente no Brasil ({totalNacional}) e Documentos
-            Internacionais ({totalInternacional}).
-          </p>
         </div>
 
         <ObservatorioTabs />

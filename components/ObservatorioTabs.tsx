@@ -3,7 +3,6 @@
 import { useState } from "react";
 import {
   OBSERVATORIO_DOCUMENTOS,
-  OBSERVATORIO_PASTAS,
   type ObservatorioEixo,
 } from "@/data/observatorio";
 
@@ -52,25 +51,8 @@ export default function ObservatorioTabs() {
       ? OBSERVATORIO_DOCUMENTOS
       : OBSERVATORIO_DOCUMENTOS.filter((doc) => doc.eixo === abaAtiva);
 
-  const pastasVisiveis =
-    abaAtiva === "todos"
-      ? OBSERVATORIO_PASTAS
-      : OBSERVATORIO_PASTAS.filter((pasta) => pasta.eixo === abaAtiva);
-
   return (
     <>
-      <div className="podcast-channel-bar">
-        <strong>Acervo no Google Drive: </strong>
-        {pastasVisiveis.map((pasta, idx) => (
-          <span key={pasta.eixo}>
-            {idx > 0 ? " · " : ""}
-            <a href={pasta.url} target="_blank" rel="noopener noreferrer">
-              {pasta.titulo} ({pasta.sigla}) ↗
-            </a>
-          </span>
-        ))}
-      </div>
-
       <div
         className="filter-tabs"
         role="tablist"
