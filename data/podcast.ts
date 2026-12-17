@@ -76,3 +76,20 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
     youtubeUrl: "https://www.youtube.com/watch?v=2clEtzSrOBI",
   },
 ];
+
+export interface PodcastReservedTab {
+  id: string;
+  numero: string;
+  titulo: string;
+  mensagem: string;
+}
+
+export const PODCAST_RESERVED_TABS: PodcastReservedTab[] = [
+  {
+    id: "episodio-03",
+    numero: "Episódio 03",
+    titulo: "Episódio 03 em breve",
+    mensagem:
+      "Espaço reservado para o terceiro episódio do Podcast: POD_Di - Diálogos Inclusivos.",
+  },
+];

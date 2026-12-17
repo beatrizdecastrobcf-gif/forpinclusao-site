@@ -3,12 +3,20 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { PODCAST_EPISODES, PODCAST_INFO } from "@/data/podcast";
+import {
+  PODCAST_EPISODES,
+  PODCAST_INFO,
+  PODCAST_RESERVED_TABS,
+} from "@/data/podcast";
 
 export function PodcastShowcase() {
   const [selectedId, setSelectedId] = useState(PODCAST_EPISODES[0].id);
-  const current =
-    PODCAST_EPISODES.find((ep) => ep.id === selectedId) ?? PODCAST_EPISODES[0];
+  const current = PODCAST_EPISODES.find((ep) => ep.id === selectedId);
+  const reserved = PODCAST_RESERVED_TABS.find((tab) => tab.id === selectedId);
+  const episodeTabs = [
+    ...PODCAST_EPISODES.map(({ id, numero }) => ({ id, numero })),
+    ...PODCAST_RESERVED_TABS.map(({ id, numero }) => ({ id, numero })),
+  ];
 
   return (
     <section className="podcast-section section-pad" id="podcast">
@@ -25,25 +33,34 @@ export function PodcastShowcase() {
           </div>
 
           <div className="podcast-tabs" role="tablist" aria-label="Episódios do podcast">
-            {PODCAST_EPISODES.map((ep) => {
-              const isActive = ep.id === current.id;
+            {episodeTabs.map((tab) => {
+              const isActive = tab.id === selectedId;
               return (
                 <button
-                  key={ep.id}
+                  key={tab.id}
                   type="button"
                   role="tab"
                   aria-selected={isActive}
                   className={`filter-tab${isActive ? " active" : ""}`}
-                  onClick={() => setSelectedId(ep.id)}
+                  onClick={() => setSelectedId(tab.id)}
                 >
-                  <span>{ep.numero}</span>
+                  <span>{tab.numero}</span>
                 </button>
               );
             })}
           </div>
         </div>
 
-        <div className="podcast-card" role="tabpanel">
+        {reserved ? (
+          <div className="acervo-empty" role="tabpanel">
+            <div className="podcast-badges">
+              <span className="pill">{reserved.numero}</span>
+            </div>
+            <h3>{reserved.titulo}</h3>
+            <p>{reserved.mensagem}</p>
+          </div>
+        ) : current ? (
+          <div className="podcast-card" role="tabpanel">
           <div className="podcast-visual">
             {current.image ? (
               <Image
@@ -124,6 +141,7 @@ export function PodcastShowcase() {
             </div>
           </div>
         </div>
+        ) : null}
       </div>
     </section>
   );
