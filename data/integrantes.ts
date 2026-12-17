@@ -18,7 +18,7 @@ export interface Integrante {
 export const GRUPO_INFO = {
   nome: "Formação de Professores e Inclusão na Perspectiva da Psicologia Histórico-Cultural",
   sigla: "FORPInclusão",
-  lider: "Professora Doutora Giovana Maria Belém Falcão",
+  lider: "Prof.ª Dr.ª Giovana Maria Belém Falcão",
   anoFormacao: "2024",
   vinculo:
     "Programa de Pós-Graduação em Educação (PPGE-UECE) · Linha de Pesquisa B – Desenvolvimento Profissional e Educação · Núcleo 1 – Desenvolvimento Docente, Currículo e Inovação",
