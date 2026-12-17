@@ -85,7 +85,7 @@ export const NOTICIAS: Noticia[] = [
     imagem: "/images/noticia-posdoc-argentina.jpg",
     imagemAlt:
       "Profa. Dra. Giovana Maria Belém Falcão durante atividades acadêmicas na Argentina, diante do letreiro da Facultad de Filosofía y Letras da Universidad de Buenos Aires (FILO:UBA).",
-    imagemWidth: 460,
-    imagemHeight: 1024,
+    imagemWidth: 425,
+    imagemHeight: 521,
   },
 ];
