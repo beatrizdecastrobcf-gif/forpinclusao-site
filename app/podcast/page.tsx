@@ -4,7 +4,7 @@ import Link from "next/link";
 import { PODCAST_EPISODES, PODCAST_INFO } from "@/data/podcast";
 
 export const metadata: Metadata = {
-  title: "POD-DI Podcast | FORPINCLUSAO",
+  title: "POD-DI Podcast | FORPInclusão",
   description:
     "POD-DI – Podcast Diálogos Inclusivos do grupo de pesquisa FORPInclusão (PPGE/UECE), com recursos de acessibilidade em Libras e legendas.",
 };

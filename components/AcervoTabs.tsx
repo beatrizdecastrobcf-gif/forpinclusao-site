@@ -203,7 +203,7 @@ export function AcervoTabs() {
             <h3>Seção em organização</h3>
             <p>
               Os registros desta categoria serão adicionados em breve ao acervo
-              do FORPINCLUSAO.
+              do FORPInclusão.
             </p>
           </div>
         )}

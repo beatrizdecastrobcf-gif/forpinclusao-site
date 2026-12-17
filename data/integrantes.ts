@@ -87,7 +87,7 @@ export const INTEGRANTES: Integrante[] = [
     instituicao: "Universidad de Ciego de Ávila (UNICA)",
     categoria: "pesquisadores",
     rede: "internacional",
-    bio: "Doctorado en Ciencias Pedagógicas pela Universidad de Ciego de Ávila (UNICA), Cuba.",
+    bio: "Doutorado em Ciências Pedagógicas pela Universidad de Ciego de Ávila (UNICA), Cuba.",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5238508228132238",
   },
   {
@@ -199,7 +199,7 @@ export const INTEGRANTES: Integrante[] = [
     instituicao: "Universidad de Ciego de Ávila Máximo Gómez Báez (UNICA)",
     categoria: "pesquisadores",
     rede: "internacional",
-    bio: "Doctorado en Ciencias de la Educación pela Universidad de Ciego de Ávila Máximo Gómez Báez (UNICA), Cuba.",
+    bio: "Doutorado em Ciências da Educação pela Universidad de Ciego de Ávila Máximo Gómez Báez (UNICA), Cuba.",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5579201714751282",
   },
   {
@@ -265,7 +265,7 @@ export const INTEGRANTES: Integrante[] = [
     instituicao: "Universidad de Ciego de Ávila (UNICA)",
     categoria: "pesquisadores",
     rede: "internacional",
-    bio: "Professora do departamento de Educação Especial na Universidad de Ciego de Ávila. Possui Licenciatura em Educação Especial, Mestrado em Atenção a crianças com discapacidades e Doutoramento em Ciências Pedagógicas. Professora do mestrado em Educação Inclusiva, Diversidade e Acessibilidade na Universidad de Ciego de Ávila.",
+    bio: "Professora do Departamento de Educação Especial na Universidad de Ciego de Ávila. Possui Licenciatura em Educação Especial, Mestrado em Atenção a crianças com deficiências e Doutorado em Ciências Pedagógicas. Professora do Mestrado em Educação Inclusiva, Diversidade e Acessibilidade na Universidad de Ciego de Ávila.",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/3908118376479574",
   },
 ];

@@ -5,9 +5,9 @@ import { ACERVO_PUBLICACOES } from "@/data/acervo";
 import { PODCAST_EPISODES } from "@/data/podcast";
 
 export const metadata: Metadata = {
-  title: "Acervo e Publicações | FORPINCLUSAO",
+  title: "Acervo e Publicações | FORPInclusão",
   description:
-    "Produções acadêmicas do grupo FORPINCLUSAO: artigos completos publicados em periódicos, livros organizados, podcasts, teses, dissertações e textos da pesquisa.",
+    "Produções acadêmicas do grupo FORPInclusão: artigos completos publicados em periódicos, livros organizados, podcasts, teses, dissertações e textos da pesquisa.",
 };
 
 export default function AcervoPage() {

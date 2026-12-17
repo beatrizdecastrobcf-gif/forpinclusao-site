@@ -35,12 +35,12 @@ export function Header() {
         <Link
           className="brand"
           href="/#inicio"
-          aria-label="FORPINCLUSAO, página inicial"
+          aria-label="FORPInclusão, página inicial"
           onClick={closeMenu}
         >
           <Image
             src="/images/logo-forpinclusao.png"
-            alt="FORPINCLUSAO — Formação de Professores e Inclusão na perspectiva da Psicologia Histórico-Cultural"
+            alt="FORPInclusão — Formação de Professores e Inclusão na perspectiva da Psicologia Histórico-Cultural"
             width={946}
             height={341}
             priority

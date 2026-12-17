@@ -4,7 +4,7 @@ import { IntegrantesTabs } from "@/components/IntegrantesTabs";
 import { GRUPO_INFO } from "@/data/integrantes";
 
 export const metadata: Metadata = {
-  title: "Quem somos | FORPINCLUSAO",
+  title: "Quem somos | FORPInclusão",
   description:
     "Grupo de Pesquisa Formação de Professores e Inclusão na Perspectiva da Psicologia Histórico-Cultural (FORPInclusão), vinculado ao PPGE-UECE.",
 };

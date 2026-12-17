@@ -3,7 +3,7 @@ import Link from "next/link";
 import ObservatorioTabs from "@/components/ObservatorioTabs";
 
 export const metadata: Metadata = {
-  title: "Observatório | FORPINCLUSAO",
+  title: "Observatório | FORPInclusão",
   description:
     "Observatório de Políticas e Documentos do Grupo de Pesquisa FORPInclusão (PPGE-UECE): legislação brasileira de Educação Especial e marcos nacionais e internacionais de formação docente.",
 };

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { NOTICIAS } from "@/data/noticias";
 
 export const metadata: Metadata = {
-  title: "Notícias e Encontros | FORPINCLUSAO",
+  title: "Notícias e Encontros | FORPInclusão",
   description:
     "Notícias, intercâmbios internacionais, eventos e registros do Grupo de Pesquisa FORPInclusão.",
 };

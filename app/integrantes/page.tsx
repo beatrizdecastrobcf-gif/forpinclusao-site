@@ -4,9 +4,9 @@ import { IntegrantesTabs } from "@/components/IntegrantesTabs";
 import { INTEGRANTES } from "@/data/integrantes";
 
 export const metadata: Metadata = {
-  title: "Integrantes | FORPINCLUSAO",
+  title: "Integrantes | FORPInclusão",
   description:
-    "Conheça pesquisadoras, pesquisadores, doutorandos, mestrandos e graduanda do grupo FORPINCLUSAO no Brasil, Argentina, Cabo Verde e Cuba.",
+    "Conheça pesquisadoras, pesquisadores, doutorandos, mestrandos e graduanda do grupo FORPInclusão no Brasil, Argentina, Cabo Verde e Cuba.",
 };
 
 export default function IntegrantesPage() {
@@ -23,7 +23,7 @@ export default function IntegrantesPage() {
               FORPInclusão
             </p>
             <h1>
-              Quem constrói o <em>FORPINCLUSAO.</em>
+              Quem constrói o <em>FORPInclusão.</em>
             </h1>
           </div>
           <p className="members-page-lede">

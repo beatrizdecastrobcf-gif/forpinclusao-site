@@ -4,7 +4,7 @@ import { PesquisaTabs } from "@/components/PesquisaTabs";
 import { PESQUISA_INFO, PESQUISA_INTEGRANTES } from "@/data/pesquisa";
 
 export const metadata: Metadata = {
-  title: "Pesquisa | FORPINCLUSAO",
+  title: "Pesquisa | FORPInclusão",
   description:
     "Pesquisa internacional “A formação inicial de professores(as) é inclusiva? Estudo e diálogo entre as realidades do Brasil, Argentina, Cuba e Cabo Verde”.",
 };

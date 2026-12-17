@@ -17,9 +17,9 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "FORPINCLUSAO | Pesquisa, formação e inclusão",
+  title: "FORPInclusão | Pesquisa, formação e inclusão",
   description:
-    "Repositório do Grupo de Pesquisa FORPINCLUSAO — formação de professores e inclusão na perspectiva da Psicologia Histórico-Cultural.",
+    "Repositório do Grupo de Pesquisa FORPInclusão — formação de professores e inclusão na perspectiva da Psicologia Histórico-Cultural.",
 };
 
 export const viewport: Viewport = {

@@ -19,7 +19,7 @@ export function Footer() {
         <Link href="/#inicio" className="footer-brand">
           <Image
             src="/images/logo-forpinclusao.png"
-            alt="FORPINCLUSAO"
+            alt="FORPInclusão"
             width={946}
             height={341}
           />
@@ -39,7 +39,7 @@ export function Footer() {
       </div>
 
       <div className="container footer-bottom">
-        <span>© {currentYear} FORPINCLUSAO · Grupo de Pesquisa</span>
+        <span>© {currentYear} FORPInclusão · Grupo de Pesquisa</span>
         <span>
           Feito de pesquisa, cuidado e colaboração <b>✳</b>
         </span>
