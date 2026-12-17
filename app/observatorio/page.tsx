@@ -1,13 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ObservatorioTabs from "@/components/ObservatorioTabs";
+import { OBSERVATORIO_DOCUMENTOS } from "@/data/observatorio";
 
 export const metadata: Metadata = {
   title: "Observatório | FORPINCLUSAO",
   description:
-    "Observatório do Grupo de Pesquisa FORPInclusão (PPGE-UECE).",
+    "Observatório de Políticas e Documentos do Grupo de Pesquisa FORPInclusão (PPGE-UECE): legislação brasileira de Educação Especial e marcos nacionais e internacionais de formação docente.",
 };
 
 export default function ObservatorioPage() {
+  const totalDocumentos = OBSERVATORIO_DOCUMENTOS.length;
+  const totalEducacaoEspecial = OBSERVATORIO_DOCUMENTOS.filter(
+    (doc) => doc.eixo === "educacao-especial"
+  ).length;
+  const totalNacional = OBSERVATORIO_DOCUMENTOS.filter(
+    (doc) => doc.eixo === "formacao-nacional"
+  ).length;
+  const totalInternacional = OBSERVATORIO_DOCUMENTOS.filter(
+    (doc) => doc.eixo === "formacao-internacional"
+  ).length;
+
   return (
     <section className="members-page section-pad">
       <div className="container">
@@ -24,18 +37,14 @@ export default function ObservatorioPage() {
             </h1>
           </div>
           <p className="members-page-lede">
-            Espaço destinado ao Observatório do grupo FORPInclusão, em
-            organização para futuras publicações e registros.
+            Repositório documental com {totalDocumentos} marcos legais e
+            normativos organizados em Educação Especial ({totalEducacaoEspecial}
+            ), Formação Docente no Brasil ({totalNacional}) e Documentos
+            Internacionais ({totalInternacional}).
           </p>
         </div>
 
-        <div className="acervo-empty">
-          <h3>Conteúdo em preparação</h3>
-          <p>
-            Esta aba ficará disponível com os conteúdos do Observatório em
-            breve.
-          </p>
-        </div>
+        <ObservatorioTabs />
       </div>
     </section>
   );
