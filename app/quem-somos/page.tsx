@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { IntegrantesTabs } from "@/components/IntegrantesTabs";
-import { GRUPO_INFO, INTEGRANTES } from "@/data/integrantes";
+import { GRUPO_INFO } from "@/data/integrantes";
 
 export const metadata: Metadata = {
   title: "Quem somos | FORPINCLUSAO",
@@ -26,10 +26,6 @@ export default function QuemSomosPage() {
               Quem <em>somos.</em>
             </h1>
           </div>
-          <p className="members-page-lede">
-            {GRUPO_INFO.nome} · {INTEGRANTES.length} integrantes em rede entre
-            Brasil, Argentina, Cabo Verde e Cuba.
-          </p>
         </div>
 
         <div className="pesquisa-overview-grid">
