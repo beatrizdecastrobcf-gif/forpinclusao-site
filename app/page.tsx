@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <>
       <section className="hero section-pad" id="inicio">
-        <div className="container hero-grid" id="pesquisa">
+        <div className="container hero-grid hero-grid-with-visual" id="pesquisa">
           <div className="hero-copy">
             <p className="eyebrow eyebrow-green">
               <span className="eyebrow-dot"></span> Pesquisa em destaque ·{" "}
@@ -38,10 +38,10 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="hero-watermark" aria-hidden="true">
+          <div className="hero-visual">
             <Image
               src="/images/arvore-forpinclusao.png"
-              alt=""
+              alt="Árvore símbolo do Grupo de Pesquisa FORPInclusão"
               width={246}
               height={268}
               priority
