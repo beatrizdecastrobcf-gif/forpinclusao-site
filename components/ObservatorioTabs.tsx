@@ -112,7 +112,7 @@ export default function ObservatorioTabs() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Abrir no Drive ↗
+                Acessar no Drive ↗
               </a>
             </div>
           </article>
