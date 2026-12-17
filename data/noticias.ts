@@ -13,6 +13,7 @@ export interface Noticia {
   imagemHeight: number;
 }
 
+// Lista em ordem cronológica decrescente (da notícia mais atual para a mais antiga).
 export const NOTICIAS: Noticia[] = [
   {
     id: "segunda-etapa-buenos-aires-2026",

@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { PodcastShowcase } from "@/components/PodcastShowcase";
+import { NoticiasTicker } from "@/components/NoticiasTicker";
 import { ACERVO_PUBLICACOES } from "@/data/acervo";
 import { GRUPO_INFO, INTEGRANTES } from "@/data/integrantes";
-import { NOTICIAS } from "@/data/noticias";
 import { PESQUISA_INFO } from "@/data/pesquisa";
 import { PODCAST_EPISODES, PODCAST_INFO } from "@/data/podcast";
 
@@ -11,7 +11,6 @@ const ARTIGOS = ACERVO_PUBLICACOES.filter((p) => p.categoria === "artigos");
 const LIVROS = ACERVO_PUBLICACOES.filter((p) => p.categoria === "livros");
 const PREVIEW_ARTIGOS = ARTIGOS.slice(0, 3);
 const PREVIEW_MEMBERS = INTEGRANTES.slice(0, 6);
-const LATEST_NEWS = NOTICIAS[0];
 
 export default function Home() {
   return (
@@ -49,6 +48,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <NoticiasTicker />
 
       <section className="research-section section-pad" id="grupo">
         <div className="container hero-grid">
@@ -198,57 +199,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {LATEST_NEWS && (
-        <section className="home-news-section section-pad" id="noticias">
-          <div className="container">
-            <div className="archive-heading">
-              <div>
-                <p className="eyebrow eyebrow-green">
-                  <span className="eyebrow-dot"></span> Notícias recentes
-                </p>
-                <h2>
-                  Destaques e <em>atividades.</em>
-                </h2>
-              </div>
-              <Link className="arrow-link" href="/noticias">
-                Ver todas as notícias ({NOTICIAS.length}) <span>↗</span>
-              </Link>
-            </div>
-
-            <article className="news-card">
-              <div
-                className={`news-media${
-                  LATEST_NEWS.imagemHeight / LATEST_NEWS.imagemWidth > 1.6
-                    ? " news-media-tall"
-                    : ""
-                }`}
-              >
-                <Image
-                  src={LATEST_NEWS.imagem}
-                  alt={LATEST_NEWS.imagemAlt}
-                  width={LATEST_NEWS.imagemWidth}
-                  height={LATEST_NEWS.imagemHeight}
-                  className="news-photo"
-                />
-              </div>
-
-              <div className="news-content">
-                <div className="podcast-badges">
-                  <span className="pill">{LATEST_NEWS.categoria}</span>
-                  <span className="pill pill-accent">{LATEST_NEWS.local}</span>
-                  <span className="pill">{LATEST_NEWS.data}</span>
-                </div>
-                <h3>{LATEST_NEWS.titulo}</h3>
-                <p className="news-body-text">{LATEST_NEWS.descricao}</p>
-                <Link className="button button-green" href="/noticias">
-                  Ver todas as {NOTICIAS.length} notícias <span>↗</span>
-                </Link>
-              </div>
-            </article>
-          </div>
-        </section>
-      )}
 
       <section className="contact-section" id="contato">
         <div className="container contact-inner">

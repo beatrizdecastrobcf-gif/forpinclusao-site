@@ -38,7 +38,7 @@ export default function NoticiasPage() {
             const paragraphs = noticia.paragrafos ?? [noticia.descricao];
 
             return (
-              <article key={noticia.id} className="news-card">
+              <article key={noticia.id} id={noticia.id} className="news-card">
                 <div
                   className={`news-media${
                     isTallPortrait ? " news-media-tall" : ""
