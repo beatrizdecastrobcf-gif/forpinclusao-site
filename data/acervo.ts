@@ -305,4 +305,81 @@ export const ACERVO_PUBLICACOES: Publicacao[] = [
     url: "https://books.google.com.br/books/about/Educa%C3%A7%C3%A3o_Especial_Inclusiva_e_Forma%C3%A7.html?id=tToKEAAAQBAJ&redir_esc=y",
     linkLabel: "Ver no Google Livros",
   },
+  {
+    id: "dissertacao-romaria-nascimento-2021",
+    categoria: "teses",
+    tipoLabel: "Dissertação de Mestrado · UECE (2021)",
+    titulo:
+      "Significações sobre educação inclusiva: formação, práticas e trajetórias de professoras da rede pública municipal de Sobral/CE",
+    autores: "Romária de Menezes do Nascimento",
+    referencia: "Universidade Estadual do Ceará · Fortaleza, 2021 · 228 f.",
+    url: "http://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=101459",
+    linkLabel: "Acessar dissertação",
+  },
+  {
+    id: "dissertacao-thiago-solon-2023",
+    categoria: "teses",
+    tipoLabel: "Dissertação de Mestrado · UECE (2023)",
+    titulo:
+      "Formação Continuada de Professores do Atendimento Educacional Especializado: reverberações para o desenvolvimento profissional docente",
+    autores: "Thiago Falcão Solon",
+    referencia: "Universidade Estadual do Ceará · Fortaleza, 2023 · 233 f.",
+    url: "http://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=109652",
+    linkLabel: "Acessar dissertação",
+  },
+  {
+    id: "dissertacao-elivana-souza-2024",
+    categoria: "teses",
+    tipoLabel: "Dissertação de Mestrado · UECE (2024)",
+    titulo:
+      "Sentidos sobre a formação inicial da UECE/FECLI: o que dizem licenciandos com deficiência?",
+    autores: "Elivana Vieira de Souza",
+    referencia: "Universidade Estadual do Ceará · Fortaleza, 2024 · 160 f.",
+    url: "http://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=113878",
+    linkLabel: "Acessar dissertação",
+  },
+  {
+    id: "dissertacao-amanda-mendonca-2026",
+    categoria: "teses",
+    tipoLabel: "Dissertação de Mestrado · UECE (2026)",
+    titulo:
+      "Constituindo-se professor: narrativas de iniciantes em contexto da Educação Inclusiva no município de Sobral-CE",
+    autores: "Amanda Costa Mendonça",
+    referencia: "Universidade Estadual do Ceará · Fortaleza, 2026 · 147 f.",
+    url: "http://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=126265",
+    linkLabel: "Acessar dissertação",
+  },
+  {
+    id: "tese-genira-oliveira-2026",
+    categoria: "teses",
+    tipoLabel: "Tese de Doutorado · UECE (2026)",
+    titulo:
+      "“Você não sabe o quanto eu caminhei pra chegar até aqui”: Um estudo sobre a inclusão de estudantes com deficiência na pós-graduação stricto sensu da Universidade Estadual do Ceará",
+    autores: "Genira Fonseca de Oliveira",
+    referencia: "Universidade Estadual do Ceará · Fortaleza, 2026 · 212 f.",
+    url: "http://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=123651",
+    linkLabel: "Acessar tese",
+  },
+  {
+    id: "tese-vivian-salmito-2026",
+    categoria: "teses",
+    tipoLabel: "Tese de Doutorado · UECE (2026)",
+    titulo:
+      "Formação continuada na perspectiva inclusiva: sentidos produzidos por professores da rede municipal de Fortaleza-CE/Brasil",
+    autores: "Vívian Almada Dutra Salmito",
+    referencia: "Universidade Estadual do Ceará · Fortaleza, 2026 · 231 f.",
+    url: "http://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=126052",
+    linkLabel: "Acessar tese",
+  },
+  {
+    id: "tese-adelaide-oliveira-neta-2025",
+    categoria: "teses",
+    tipoLabel: "Tese de Doutorado · UECE (2025)",
+    titulo:
+      "Metamorfose, entre o eu e o outro: a constituição da identidade dos professores do atendimento educacional especializado",
+    autores: "Adelaide de Sousa Oliveira Neta",
+    referencia: "Universidade Estadual do Ceará · Fortaleza, 2025 · 252 f.",
+    url: "http://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=121447",
+    linkLabel: "Acessar tese",
+  },
 ];
