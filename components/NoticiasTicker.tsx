@@ -47,8 +47,7 @@ export function NoticiasTicker() {
         <div className="news-ticker-topbar">
           <div className="news-ticker-heading">
             <span className="eyebrow">
-              <span className="eyebrow-dot"></span> Notícias recentes · Ordem
-              cronológica
+              <span className="eyebrow-dot"></span> Notícias Recentes
             </span>
           </div>
 
