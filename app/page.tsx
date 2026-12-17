@@ -37,6 +37,16 @@ export default function Home() {
               </Link>
             </div>
           </div>
+
+          <div className="hero-watermark" aria-hidden="true">
+            <Image
+              src="/images/arvore-forpinclusao.png"
+              alt=""
+              width={246}
+              height={268}
+              priority
+            />
+          </div>
         </div>
       </section>
 
